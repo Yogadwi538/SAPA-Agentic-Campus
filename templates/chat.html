@@ -1,0 +1,93 @@
+
+<!doctype html>
+<html lang="id">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+
+    <title>Chat | SAPA</title>
+
+    <link rel="icon" href="/static/images/avatar.webp">
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+
+<body class="chat-page">
+
+    <aside id="sidebar">
+
+        <a class="brand side-brand" href="/">
+            <img src="/static/images/logo.jpg" alt="Logo UIN">
+            <strong>S<span>APA</span></strong>
+        </a>
+
+        <button id="new-chat" class="new-chat">
+            ＋ Chat Baru
+        </button>
+
+        <div class="history-label">Riwayat</div>
+
+        <div id="history"></div>
+
+        <a class="back" href="/">← Beranda</a>
+
+    </aside>
+
+    <main class="workspace">
+
+        <header class="chat-header">
+
+            <button id="toggle" aria-label="Buka riwayat">
+                ☰
+            </button>
+
+            <span>SAPA</span>
+
+            <small>IndoBERT</small>
+
+        </header>
+
+        <section id="messages" aria-live="polite"></section>
+
+        <section id="welcome">
+
+            <img src="/static/images/avatar.webp" alt="Robot">
+
+            <h2>Halo, Mahasiswa!</h2>
+
+            <p>Tanyakan informasi akademik.</p>
+
+            <div class="suggestions">
+                <button>Kapan pengisian KRS?</button>
+                <button>Kapan UAS?</button>
+                <button>Ada beasiswa apa saja?</button>
+            </div>
+
+        </section>
+
+        <form id="composer">
+
+            <input
+                id="question"
+                maxlength="1000"
+                placeholder="Ketik pertanyaan..."
+                aria-label="Pertanyaan"
+                autocomplete="off"
+                required
+            >
+
+            <button id="send" aria-label="Kirim">
+                ➤
+            </button>
+
+        </form>
+
+        <footer>
+            Informasi akademik · Periksa sumber resmi
+        </footer>
+
+    </main>
+
+    <script src="/static/js/script.js"></script>
+
+</body>
+</html>

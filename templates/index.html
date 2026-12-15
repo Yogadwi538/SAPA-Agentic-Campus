@@ -1,0 +1,55 @@
+
+<!doctype html>
+<html lang="id">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+
+    <title>SAPA | Sistem Asisten Pelayanan Akademik</title>
+
+    <link rel="icon" href="{{ url_for('static',filename='images/avatar.webp') }}">
+    <link rel="stylesheet" href="{{ url_for('static',filename='css/style.css') }}">
+</head>
+
+<body class="landing">
+
+    <header class="nav">
+        <a class="brand" href="/">
+            <img src="/static/images/logo.jpg" alt="Logo UIN">
+            <span>
+                UIN Sunan Gunung Djati<br>
+                Bandung
+            </span>
+        </a>
+
+        <nav>
+            <a class="active" href="/">Beranda</a>
+            <a href="/chat">Agen</a>
+        </nav>
+    </header>
+
+    <main class="hero">
+
+        <section class="intro">
+            <h1>S<span>APA</span><sup>✦</sup></h1>
+
+            <div class="dash"></div>
+
+            <p>Sistem Asisten Pelayanan Akademik</p>
+
+            <a class="cta" href="/chat">
+                Mulai Chat <span>→</span>
+            </a>
+        </section>
+
+        <div class="mascot">
+            <div class="halo"></div>
+            <img src="/static/images/mascot.png" alt="Robot SAPA">
+        </div>
+
+    </main>
+
+    <div class="wave"></div>
+
+</body>
+</html>

@@ -1,0 +1,5 @@
+# Agentic Campus — Dataset v1
+
+1500 pertanyaan sintetis, 30 intent, 50 per intent. Dibuat dari 5 stem per intent dengan 10 variasi pembungkus; bukan percakapan mahasiswa asli. Kolom text dan intent untuk training. group_id dan split untuk mencegah satu stem tersebar antar subset. Split awal 900/300/300 (60/20/20), bukan 80/10/10 karena hanya 5 stem per kelas. Evaluasi ini tetap sintetis; kumpulkan pertanyaan independen dari mahasiswa sebelum menyimpulkan generalisasi.
+
+Knowledge base berupa objek JSON dengan key intent. Status fakta/jadwal merujuk sumber, rujukan berarti detail belum diverifikasi, sosial/fallback adalah respons desain. Jadwal historis tidak boleh dianggap jadwal mendatang. Tidak ada data pribadi. Sumber FST dipakai sebagai cakupan awal, fakultas/prodi pengguna belum dikonfirmasi. Instagram tidak digunakan. Detail PKL, wisuda, skripsi dan prosedur pembayaran belum cukup terverifikasi; tidak dibuat-buat. sources.csv mencatat sumber termasuk rujukan silang FST S12. Model belum dilatih.

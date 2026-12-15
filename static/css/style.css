@@ -1,0 +1,563 @@
+
+:root {
+    --navy: #103f78;
+    --blue: #0d4b91;
+    --yellow: #ffc51b;
+    --ink: #12243e;
+    --muted: #66758a;
+    --line: #e4eaf2;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Inter, Segoe UI, Arial, sans-serif;
+    color: var(--ink);
+    background: #fff;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button,
+input {
+    font: inherit;
+}
+
+button,
+a {
+    -webkit-tap-highlight-color: transparent;
+}
+
+button {
+    cursor: pointer;
+}
+
+button:disabled {
+    opacity: .5;
+    cursor: wait;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible {
+    outline: 3px solid #e7ac00;
+    outline-offset: 3px;
+}
+
+/* LANDING PAGE */
+
+.landing {
+    min-height: 100vh;
+    position: relative;
+    overflow-x: hidden;
+    background: #fbfcfe;
+}
+
+/* NAVBAR */
+
+.nav {
+    max-width: 1250px;
+    margin: auto;
+    padding: 28px 48px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+    z-index: 2;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    font-weight: 650;
+    font-size: 15px;
+}
+
+.brand img {
+    width: 58px;
+    height: 58px;
+    object-fit: contain;
+    border-radius: 12px;
+}
+
+.nav nav {
+    display: flex;
+    gap: 35px;
+    color: var(--navy);
+    font-weight: 600;
+}
+
+.active {
+    border-bottom: 3px solid var(--yellow);
+    padding-bottom: 8px;
+}
+
+/* HERO SECTION */
+
+.hero {
+    max-width: 1200px;
+    min-height: calc(100vh - 114px);
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    padding: 30px 48px 75px;
+    position: relative;
+    z-index: 1;
+}
+
+.intro h1 {
+    font-size: clamp(64px, 8vw, 116px);
+    letter-spacing: -.065em;
+    line-height: .96;
+    margin: 0;
+    color: var(--navy);
+}
+
+.intro h1 span {
+    color: #eab000;
+}
+
+.intro sup {
+    font-size: 35px;
+    color: var(--yellow);
+    vertical-align: top;
+    margin-left: 12px;
+}
+
+.dash {
+    width: 75px;
+    height: 7px;
+    border-radius: 9px;
+    background: #2580c5;
+    margin: 30px 0 20px;
+}
+
+.intro p {
+    font-size: 20px;
+    color: var(--muted);
+    margin: 0 0 30px;
+}
+
+.cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 36px;
+    background: var(--navy);
+    color: white;
+    padding: 17px 30px;
+    border-radius: 40px;
+    font-weight: 650;
+    box-shadow: 0 8px 20px #103f7820;
+}
+
+.cta:hover {
+    background: #082e60;
+}
+
+/* MASKOT ROBOT */
+
+.mascot {
+    position: relative;
+    align-self: end;
+    display: flex;
+    justify-content: center;
+    isolation: isolate;
+}
+
+/* REVISI: ROBOT DI DEPAN LINGKARAN */
+
+.mascot img {
+    width: 100%;
+    max-height: 68vh;
+    object-fit: contain;
+    position: relative;
+    z-index: 1;
+    mix-blend-mode: normal;
+}
+
+/* REVISI: LINGKARAN DI BELAKANG ROBOT */
+
+.halo {
+    position: absolute;
+    width: 85%;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    background: #fff0b5;
+    right: 0;
+    bottom: 8%;
+    z-index: 0;
+}
+
+/* DEKORASI BAWAH */
+
+.wave {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 85px;
+    background: var(--navy);
+    clip-path: polygon(
+        0 55%,
+        25% 85%,
+        60% 100%,
+        100% 0,
+        100% 100%,
+        0 100%
+    );
+}
+
+/* HALAMAN CHATBOT */
+
+.chat-page {
+    display: flex;
+    height: 100dvh;
+    overflow: hidden;
+    background: #f8fafd;
+}
+
+/* SIDEBAR */
+
+aside {
+    width: 265px;
+    flex: none;
+    background: var(--navy);
+    color: white;
+    padding: 28px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+.side-brand {
+    font-size: 23px;
+    line-height: 1.1;
+}
+
+.side-brand span {
+    color: var(--yellow);
+}
+
+.new-chat {
+    border: 0;
+    border-radius: 30px;
+    background: white;
+    color: var(--navy);
+    padding: 13px;
+    font-weight: 650;
+}
+
+.history-label {
+    font-size: 13px;
+    color: #d3e0ef;
+    border-top: 1px solid #ffffff25;
+    padding-top: 18px;
+}
+
+#history {
+    overflow: auto;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.history-item {
+    display: flex;
+    gap: 5px;
+    background: #ffffff0d;
+    border-radius: 10px;
+}
+
+.history-item.selected {
+    background: #ffffff24;
+}
+
+.history-item button {
+    border: 0;
+    background: none;
+    color: white;
+    padding: 12px;
+    text-align: left;
+}
+
+.history-item button:first-child {
+    flex: 1;
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.back {
+    font-size: 14px;
+    color: #d3e0ef;
+}
+
+/* AREA CHAT */
+
+.workspace {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+
+.chat-header {
+    height: 70px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 0 30px;
+    border-bottom: 1px solid var(--line);
+    background: white;
+    font-weight: 650;
+}
+
+.chat-header small {
+    margin-left: auto;
+    color: var(--muted);
+    font-weight: 400;
+}
+
+#toggle {
+    display: none;
+    border: 0;
+    background: none;
+    color: var(--navy);
+    font-size: 23px;
+}
+
+/* PESAN CHAT */
+
+#messages {
+    flex: 1;
+    overflow: auto;
+    padding: 28px max(24px, calc((100% - 820px)/2));
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+/* TAMPILAN AWAL CHAT */
+
+#welcome {
+    position: absolute;
+    top: 45%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 90%;
+    text-align: center;
+}
+
+#welcome[hidden] {
+    display: none;
+}
+
+#welcome img {
+    width: 130px;
+    height: 130px;
+    object-fit: contain;
+    mix-blend-mode: multiply;
+}
+
+#welcome h2 {
+    font-size: 28px;
+    margin: 12px 0 8px;
+    color: var(--navy);
+}
+
+#welcome p {
+    color: var(--muted);
+    margin: 0 0 24px;
+}
+
+.suggestions {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.suggestions button {
+    background: white;
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    padding: 9px 13px;
+    color: var(--navy);
+    font-size: 13px;
+}
+
+/* CHAT BUBBLE */
+
+.message {
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+}
+
+.message.user {
+    justify-content: flex-end;
+}
+
+.message img {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+    border-radius: 50%;
+    background: white;
+}
+
+.bubble {
+    max-width: 85%;
+    padding: 15px 18px;
+    border-radius: 18px;
+    background: white;
+    border: 1px solid var(--line);
+    line-height: 1.6;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+.user .bubble {
+    background: #e0edff;
+    border: 0;
+    color: #123e72;
+}
+
+.meta {
+    font-size: 11px;
+    color: var(--muted);
+    border-top: 1px solid var(--line);
+    margin-top: 10px;
+    padding-top: 8px;
+}
+
+.source {
+    display: block;
+    color: var(--blue);
+    font-size: 13px;
+    margin-top: 8px;
+    text-decoration: underline;
+}
+
+/* INPUT PERTANYAAN */
+
+#composer {
+    display: flex;
+    gap: 12px;
+    margin: 12px auto 0;
+    width: min(820px, calc(100% - 40px));
+    background: white;
+    border: 1px solid var(--line);
+    border-radius: 24px;
+    padding: 8px;
+    box-shadow: 0 5px 24px #103f780c;
+}
+
+#question {
+    flex: 1;
+    min-width: 0;
+    border: 0;
+    background: none;
+    padding: 12px;
+    outline: none;
+}
+
+#send {
+    border: 0;
+    background: var(--navy);
+    color: white;
+    border-radius: 17px;
+    width: 46px;
+    font-size: 21px;
+}
+
+footer {
+    text-align: center;
+    color: var(--muted);
+    font-size: 11px;
+    padding: 12px;
+}
+
+.error .bubble {
+    color: #9d2929;
+}
+
+/* RESPONSIVE MOBILE */
+
+@media (max-width: 700px) {
+
+    .nav {
+        padding: 18px 20px;
+    }
+
+    .nav nav {
+        gap: 14px;
+    }
+
+    .brand {
+        font-size: 12px;
+    }
+
+    .brand img {
+        width: 44px;
+        height: 44px;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        padding: 40px 24px 50px;
+        gap: 25px;
+    }
+
+    .intro h1 {
+        font-size: 72px;
+    }
+
+    .mascot img {
+        max-height: 42vh;
+    }
+
+    .wave {
+        height: 45px;
+    }
+
+    aside {
+        display: none;
+        position: fixed;
+        inset: 0 auto 0 0;
+        z-index: 5;
+        box-shadow: 0 0 0 100vmax #0005;
+    }
+
+    aside.open {
+        display: flex;
+    }
+
+    #toggle {
+        display: block;
+    }
+
+    .chat-header {
+        padding: 0 18px;
+    }
+
+    #messages {
+        padding: 20px 12px;
+    }
+
+    .bubble {
+        max-width: 86%;
+    }
+
+}

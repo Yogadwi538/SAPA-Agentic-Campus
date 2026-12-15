@@ -1,0 +1,32 @@
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Model IndoBERT
+model/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+
+# Environment Variables
+.env
+.env.local
+
+# Training Output
+checkpoint-*/
+checkpoints/
+runs/
+logs/
+
+# Temporary Files
+*.log
+.DS_Store
+Thumbs.db

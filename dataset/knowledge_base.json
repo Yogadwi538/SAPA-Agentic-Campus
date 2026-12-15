@@ -1,0 +1,272 @@
+{
+  "jadwal_krs": {
+    "intent": "jadwal_krs",
+    "answer": "Berdasarkan kalender akademik tahun ajaran 2026/2027, berikut jadwal pengisian Kartu Rencana Studi (KRS):\n\n• Semester ganjil, mahasiswa lama: 3–28 Agustus 2026.\n• Semester ganjil, mahasiswa baru: 15–28 Agustus 2026.\n• Semester genap: 4–29 Januari 2027.\n\nSebaiknya siapkan rencana mata kuliah dan konsultasikan dengan pembimbing akademik sebelum batas pengisian.",
+    "source": "https://uinsgd.ac.id/kalender-akademik/",
+    "source_id": "S01",
+    "status": "jadwal",
+    "verified_at": "2026-12-15",
+    "academic_year": "2026/2027"
+  },
+  "cara_krs": {
+    "intent": "cara_krs",
+    "answer": "Kamu dapat mengisi Kartu Rencana Studi (KRS) melalui portal SALAM (https://salam.uinsgd.ac.id/).\n\nSebagai persiapan, tentukan mata kuliah yang ingin diambil dan perhatikan jadwal pengisian KRS. Untuk mengetahui langkah pengisian yang berlaku serta proses persetujuan, hubungi program studi atau pembimbing akademikmu.",
+    "source": "https://uinsgd.ac.id/ingat-kalender-akademik-2026-2027/",
+    "source_id": "S02",
+    "status": "rujukan",
+    "verified_at": "2026-12-15",
+    "academic_year": null
+  },
+  "jadwal_ukt": {
+    "intent": "jadwal_ukt",
+    "answer": "Berikut jadwal pembayaran UKT mahasiswa lama pada tahun ajaran 2026/2027:\n\n• Semester ganjil: 6 Juli–14 Agustus 2026.\n• Semester genap: 4–29 Januari 2027.\n\nSebaiknya periksa tagihan dan petunjuk pembayaran resmi sebelum tenggat agar kamu dapat mempersiapkan pembayaran tepat waktu.",
+    "source": "https://uinsgd.ac.id/kalender-akademik/",
+    "source_id": "S01",
+    "status": "jadwal",
+    "verified_at": "2026-12-15",
+    "academic_year": "2026/2027"
+  },
+  "cara_bayar_ukt": {
+    "intent": "cara_bayar_ukt",
+    "answer": "Untuk membayar UKT, periksa terlebih dahulu tagihan dan petunjuk resmi melalui portal SALAM atau bagian keuangan kampus.\n\nRincian kanal pembayaran dan langkah transaksi belum terverifikasi dalam informasi yang saya miliki. Karena itu, pastikan nomor pembayaran, nominal tagihan, dan tujuan pembayaran sesuai petunjuk resmi sebelum melakukan transaksi.",
+    "source": "https://uinsgd.ac.id/ingat-kalender-akademik-2026-2027/",
+    "source_id": "S02",
+    "status": "rujukan",
+    "verified_at": "2026-12-15",
+    "academic_year": null
+  },
+  "jadwal_uts": {
+    "intent": "jadwal_uts",
+    "answer": "Berdasarkan kalender akademik tahun ajaran 2026/2027, jadwal Ujian Tengah Semester (UTS) adalah:\n\n• Semester ganjil: 19–23 Oktober 2026.\n• Semester genap: 12–16 April 2027.\n\nJangan lupa memeriksa jadwal ujian masing-masing mata kuliah dan mempersiapkan materi yang akan diujikan.",
+    "source": "https://uinsgd.ac.id/kalender-akademik/",
+    "source_id": "S01",
+    "status": "jadwal",
+    "verified_at": "2026-12-15",
+    "academic_year": "2026/2027"
+  },
+  "jadwal_uas": {
+    "intent": "jadwal_uas",
+    "answer": "Berdasarkan kalender akademik tahun ajaran 2026/2027, berikut jadwal pelaksanaan Ujian Akhir Semester (UAS):\n\n• Semester ganjil: 21–31 Desember 2026.\n• Semester genap: 21–25 Juni 2027.\n\nPastikan kamu memeriksa jadwal ujian masing-masing mata kuliah dan mempersiapkan materi perkuliahan sebelum ujian berlangsung. Semangat belajar dan semoga ujianmu lancar!",
+    "source": "https://uinsgd.ac.id/kalender-akademik/",
+    "source_id": "S01",
+    "status": "jadwal",
+    "verified_at": "2026-12-15",
+    "academic_year": "2026/2027"
+  },
+  "jadwal_kuliah": {
+    "intent": "jadwal_kuliah",
+    "answer": "Periode perkuliahan tahun ajaran 2026/2027 tercantum sebagai berikut:\n\n• Semester ganjil: 31 Agustus–18 Desember 2026.\n• Semester genap: 8 Februari–25 Juni 2027.\n\nTanggal tersebut merupakan periode perkuliahan umum. Untuk mengetahui hari, jam, dan ruang kelas masing-masing mata kuliah, periksa jadwal akademik yang berlaku untuk kelasmu.",
+    "source": "https://uinsgd.ac.id/kalender-akademik/",
+    "source_id": "S01",
+    "status": "jadwal",
+    "verified_at": "2026-12-15",
+    "academic_year": "2026/2027"
+  },
+  "jadwal_nilai": {
+    "intent": "jadwal_nilai",
+    "answer": "Berikut periode input nilai tahun ajaran 2026/2027:\n\n• Semester ganjil: 1–15 Januari 2027.\n• Semester genap: 28 Juni–9 Juli 2027.\n\nPerlu diperhatikan bahwa tanggal tersebut merupakan jadwal input nilai, bukan jaminan kapan nilai akan tampil. Kamu dapat memeriksa KHS secara berkala melalui SALAM.",
+    "source": "https://uinsgd.ac.id/kalender-akademik/",
+    "source_id": "S01",
+    "status": "jadwal",
+    "verified_at": "2026-12-15",
+    "academic_year": "2026/2027"
+  },
+  "cek_khs": {
+    "intent": "cek_khs",
+    "answer": "Kartu Hasil Studi (KHS) dapat dilihat melalui portal SALAM di https://salam.uinsgd.ac.id/.\n\nKHS membantu kamu meninjau hasil studi pada semester terkait. Siapkan akun akademikmu untuk mengakses portal. Apabila nilai belum muncul atau terdapat informasi yang tidak sesuai, kamu dapat meminta penjelasan kepada program studi.",
+    "source": "https://pascaiat.uinsgd.ac.id/layanan-mahasiswa/",
+    "source_id": "S06",
+    "status": "fakta",
+    "verified_at": "2026-12-15",
+    "academic_year": null
+  },
+  "hitung_ipk": {
+    "intent": "hitung_ipk",
+    "answer": "Indeks Prestasi Kumulatif (IPK) dihitung berdasarkan bobot nilai dan jumlah SKS seluruh mata kuliah yang diperhitungkan.\n\nRumus: IPK = jumlah (bobot nilai × SKS) / total SKS terkait.\n\nContoh ilustrasi: jika dua mata kuliah masing-masing memiliki 3 SKS dengan bobot 4 dan 3, IPK untuk kedua mata kuliah tersebut adalah (12 + 9) / 6 = 3,50.",
+    "source": "https://ppid.uinsgd.ac.id/api/uploads/media/documents/1768370820253.pdf#page=69",
+    "source_id": "S04",
+    "status": "fakta",
+    "verified_at": "2026-12-15",
+    "academic_year": null
+  },
+  "batas_sks": {
+    "intent": "batas_sks",
+    "answer": "Menurut Pedoman Akademik 2025, batas pengambilan mata kuliah setelah semester kedua adalah 24 SKS per semester. Untuk semester antara, batasnya 9 SKS.\n\nBatas tersebut tidak berarti setiap mahasiswa otomatis dapat mengambil jumlah maksimum. Konfirmasikan batas SKS individual kepada program studi sebelum menyusun KRS.",
+    "source": "https://ppid.uinsgd.ac.id/api/uploads/media/documents/1768370820253.pdf#page=30",
+    "source_id": "S05",
+    "status": "fakta",
+    "verified_at": "2026-12-15",
+    "academic_year": null
+  },
+  "syarat_cuti": {
+    "intent": "syarat_cuti",
+    "answer": "Menurut Pedoman Akademik 2025, mahasiswa S1 dapat mengajukan cuti terencana setelah menempuh minimal 30 SKS. Batas cuti adalah dua semester selama masa studi.\n\nJika kamu berencana mengambil cuti, sebaiknya konsultasikan kondisi akademik dan persyaratan administrasi kepada pembimbing akademik atau program studi terlebih dahulu.",
+    "source": "https://ppid.uinsgd.ac.id/api/uploads/media/documents/1768370820253.pdf#page=43",
+    "source_id": "S03",
+    "status": "fakta",
+    "verified_at": "2026-12-15",
+    "academic_year": null
+  },
+  "pengajuan_cuti": {
+    "intent": "pengajuan_cuti",
+    "answer": "Untuk mengajukan cuti kuliah, permohonan ditujukan kepada rektor melalui dekan dengan sepengetahuan pembimbing akademik. Pedoman Akademik 2025 menetapkan tenggat dua minggu sebelum herregistrasi.\n\nSebaiknya konsultasikan rencana cuti dengan pembimbing akademik dan tanyakan dokumen serta prosedur administrasi yang berlaku kepada program studi.",
+    "source": "https://ppid.uinsgd.ac.id/api/uploads/media/documents/1768370820253.pdf#page=43",
+    "source_id": "S03",
+    "status": "fakta",
+    "verified_at": "2026-12-15",
+    "academic_year": null
+  },
+  "jadwal_cuti": {
+    "intent": "jadwal_cuti",
+    "answer": "Kalender akademik tahun ajaran 2026/2027 mencantumkan periode cuti berikut:\n\n• Semester ganjil: 6 Juli–14 Agustus 2026.\n• Semester genap: 4–29 Januari 2027.\n\nSelain periode tersebut, perhatikan tenggat pengajuan permohonan dalam pedoman akademik. Hubungi program studi agar pengajuanmu sesuai ketentuan.",
+    "source": "https://uinsgd.ac.id/kalender-akademik/",
+    "source_id": "S01",
+    "status": "jadwal",
+    "verified_at": "2026-12-15",
+    "academic_year": "2026/2027"
+  },
+  "jenis_beasiswa": {
+    "intent": "jenis_beasiswa",
+    "answer": "Beberapa jenis beasiswa yang tercantum dalam informasi kampus antara lain:\n\n• KIP Kuliah, Tahfidz, dan Prestasi.\n• BI, DIPA, dan Supersemar.\n• BRI dan Baznas.\n\nDaftar ini bukan berarti semua program sedang membuka pendaftaran. Periksa pengumuman resmi untuk mengetahui jadwal, persyaratan, dan status masing-masing beasiswa.",
+    "source": "https://uinsgd.ac.id/beasiswa/",
+    "source_id": "S07",
+    "status": "fakta",
+    "verified_at": "2026-12-15",
+    "academic_year": null
+  },
+  "kip_kuliah": {
+    "intent": "kip_kuliah",
+    "answer": "Program KIP Kuliah 2026 ditujukan kepada mahasiswa baru tahun ajaran 2026/2027 yang memenuhi persyaratan. Pendaftaran berlangsung pada 26 Agustus–13 September 2026 dan telah berakhir.\n\nUntuk mengetahui informasi seleksi atau pengumuman program berikutnya, pantau portal beasiswa kampus di https://beasiswa.uinsgd.ac.id. Persyaratan dan jadwal periode berikutnya belum terverifikasi.",
+    "source": "https://uinsgd.ac.id/beasiswa-kip-kuliah-2026-resmi-dibuka-khusus-untuk-mahasiswa-baru/",
+    "source_id": "S08",
+    "status": "fakta",
+    "verified_at": "2026-12-15",
+    "academic_year": null
+  },
+  "jadwal_kkn": {
+    "intent": "jadwal_kkn",
+    "answer": "Kalender akademik tahun ajaran 2026/2027 mencantumkan pelaksanaan Kuliah Kerja Nyata (KKN) pada 20 Juli–24 Agustus 2026.\n\nJadwal tersebut sudah berlalu dan jadwal berikutnya belum terverifikasi dalam informasi yang saya miliki. Jika kamu berencana mengikuti KKN, periksa pengumuman terbaru dari LP2M kampus.",
+    "source": "https://uinsgd.ac.id/kalender-akademik/",
+    "source_id": "S01",
+    "status": "jadwal",
+    "verified_at": "2026-12-15",
+    "academic_year": "2026/2027"
+  },
+  "cara_kkn": {
+    "intent": "cara_kkn",
+    "answer": "Menurut panduan LP2M, mahasiswa diarahkan ke menu layanan aplikasi KKN, kemudian masuk menggunakan NIM dan sandi SALAM/SIAKAD.\n\nSebelum mendaftar, sebaiknya periksa pengumuman terbaru untuk memastikan alur, persyaratan, dan jadwal pendaftaran yang berlaku. Jangan membagikan sandi akun akademikmu kepada orang lain.",
+    "source": "https://lp2m.uinsgd.ac.id/storage/files/download/N8ZHGPIIYPJLVLH1623664350.pdf#page=4",
+    "source_id": "S09",
+    "status": "fakta",
+    "verified_at": "2026-12-15",
+    "academic_year": null
+  },
+  "akses_salam": {
+    "intent": "akses_salam",
+    "answer": "SALAM merupakan portal akademik resmi yang dapat diakses melalui https://salam.uinsgd.ac.id/. Portal ini digunakan untuk layanan administrasi, jadwal, dan KRS.\n\nGunakan akun akademikmu untuk mengakses layanan yang diperlukan. Jika mengalami kendala akses, mintalah bantuan melalui layanan akademik kampus.",
+    "source": "https://uinsgd.ac.id/ingat-kalender-akademik-2026-2027/",
+    "source_id": "S02",
+    "status": "fakta",
+    "verified_at": "2026-12-15",
+    "academic_year": null
+  },
+  "pedoman_akademik": {
+    "intent": "pedoman_akademik",
+    "answer": "Buku pedoman akademik dapat menjadi rujukan ketika kamu ingin mengetahui ketentuan perkuliahan dan administrasi studi. FST menyediakan tautan Pedoman Akademik 2025 serta edisi sebelumnya di https://fst.uinsgd.ac.id/pedoman-akademik/.\n\nPastikan kamu menggunakan edisi yang sesuai dengan ketentuan program studi dan tahun akademikmu.",
+    "source": "https://fst.uinsgd.ac.id/pedoman-akademik/",
+    "source_id": "S10",
+    "status": "fakta",
+    "verified_at": "2026-12-15",
+    "academic_year": null
+  },
+  "akses_lms": {
+    "intent": "akses_lms",
+    "answer": "EKNOWS tercantum sebagai Learning Management System (LMS) pada halaman layanan mahasiswa. Layanan ini digunakan untuk materi perkuliahan, tugas, dan ujian daring.\n\nKamu dapat mengaksesnya melalui halaman layanan mahasiswa. Ikuti petunjuk dosen untuk mengetahui materi atau aktivitas pembelajaran yang perlu kamu selesaikan.",
+    "source": "https://pascaiat.uinsgd.ac.id/layanan-mahasiswa/",
+    "source_id": "S06",
+    "status": "fakta",
+    "verified_at": "2026-12-15",
+    "academic_year": null
+  },
+  "akses_perpustakaan": {
+    "intent": "akses_perpustakaan",
+    "answer": "Halaman layanan mahasiswa menyediakan beberapa rujukan untuk mencari koleksi perpustakaan dan karya ilmiah, yaitu OPAC, E-Library, dan Digilib.\n\nKamu dapat memanfaatkan layanan tersebut untuk mencari referensi tugas atau penelitian. Periksa ketentuan akses pada masing-masing layanan sebelum menggunakan koleksi yang tersedia.",
+    "source": "https://pascaiat.uinsgd.ac.id/layanan-mahasiswa/",
+    "source_id": "S06",
+    "status": "fakta",
+    "verified_at": "2026-12-15",
+    "academic_year": null
+  },
+  "banding_nilai": {
+    "intent": "banding_nilai",
+    "answer": "Menurut Pedoman Akademik 2025, pengajuan banding nilai dapat dilakukan maksimal satu bulan setelah masa UAS.\n\nJika kamu merasa terdapat ketidaksesuaian nilai, siapkan informasi mata kuliah dan alasan pengajuan secara jelas. Hubungi program studi untuk mengetahui prosedur rinci dan dokumen yang diperlukan.",
+    "source": "https://ppid.uinsgd.ac.id/api/uploads/media/documents/1768370820253.pdf#page=66",
+    "source_id": "S11",
+    "status": "fakta",
+    "verified_at": "2026-12-15",
+    "academic_year": null
+  },
+  "ujian_komprehensif": {
+    "intent": "ujian_komprehensif",
+    "answer": "Pedoman Akademik 2025 menyebutkan bahwa ujian komprehensif dapat diikuti setelah mahasiswa lulus seluruh mata kuliah yang disajikan oleh program studi.\n\nSebelum mengikuti ujian, periksa kembali hasil studimu dan konsultasikan kesiapan akademik dengan program studi. Jadwal serta prosedur pendaftaran perlu dikonfirmasi kepada pihak terkait.",
+    "source": "https://ppid.uinsgd.ac.id/api/uploads/media/documents/1768370820253.pdf#page=66",
+    "source_id": "S11",
+    "status": "fakta",
+    "verified_at": "2026-12-15",
+    "academic_year": null
+  },
+  "syarat_sks_lulus": {
+    "intent": "syarat_sks_lulus",
+    "answer": "Menurut Pedoman Akademik 2025, jumlah minimal SKS untuk program sarjana adalah 144 SKS.\n\nNamun, jumlah SKS saja tidak cukup untuk memastikan seluruh persyaratan kelulusan telah terpenuhi. Periksa pedoman akademik dan konsultasikan hasil studi dengan program studi untuk mengetahui persyaratan lainnya.",
+    "source": "https://ppid.uinsgd.ac.id/api/uploads/media/documents/1768370820253.pdf#page=30",
+    "source_id": "S05",
+    "status": "fakta",
+    "verified_at": "2026-12-15",
+    "academic_year": null
+  },
+  "jadwal_pbak": {
+    "intent": "jadwal_pbak",
+    "answer": "Pengenalan Budaya Akademik dan Kemahasiswaan (PBAK) tahun ajaran 2026/2027 dijadwalkan pada 24–27 Agustus 2026.\n\nJadwal tersebut sudah berlalu. Untuk informasi kegiatan atau periode berikutnya, periksa pengumuman resmi kampus. Jadwal berikutnya belum tersedia dalam informasi yang saya miliki.",
+    "source": "https://uinsgd.ac.id/kalender-akademik/",
+    "source_id": "S01",
+    "status": "jadwal",
+    "verified_at": "2026-12-15",
+    "academic_year": "2026/2027"
+  },
+  "jadwal_semester_antara": {
+    "intent": "jadwal_semester_antara",
+    "answer": "Kalender akademik tahun ajaran 2026/2027 mencantumkan periode kuliah semester antara pada 5 Juli–28 Agustus 2026.\n\nJika kamu tertarik mengikuti semester antara pada periode berikutnya, tanyakan ketersediaan mata kuliah, jadwal, dan ketentuan pendaftaran kepada program studi. Jadwal berikutnya belum terverifikasi.",
+    "source": "https://uinsgd.ac.id/kalender-akademik/",
+    "source_id": "S01",
+    "status": "jadwal",
+    "verified_at": "2026-12-15",
+    "academic_year": "2026/2027"
+  },
+  "greeting": {
+    "intent": "greeting",
+    "answer": "Halo, Sobat Kampus! Saya siap membantu kamu mencari informasi akademik UIN SGD Bandung. Ada yang ingin kamu tanyakan?",
+    "source": null,
+    "source_id": null,
+    "status": "sosial",
+    "verified_at": null,
+    "academic_year": null
+  },
+  "closing": {
+    "intent": "closing",
+    "answer": "Sama-sama! Semoga informasi tadi membantu. Semangat kuliah dan sampai jumpa!",
+    "source": null,
+    "source_id": null,
+    "status": "sosial",
+    "verified_at": null,
+    "academic_year": null
+  },
+  "out_of_scope": {
+    "intent": "out_of_scope",
+    "answer": "Maaf, saya hanya dapat membantu informasi akademik UIN SGD Bandung. Kamu bisa bertanya tentang KRS, UKT, jadwal ujian, beasiswa, atau layanan akademik lainnya.",
+    "source": null,
+    "source_id": null,
+    "status": "fallback",
+    "verified_at": null,
+    "academic_year": null
+  }
+}

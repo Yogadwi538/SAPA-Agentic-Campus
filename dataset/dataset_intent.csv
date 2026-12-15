@@ -1,0 +1,1501 @@
+﻿text,intent,group_id,origin,split
+"Tolong info, kapan semester pendek.",jadwal_semester_antara,jadwal_semester_antara_1,synthetic_template,train
+"Min, kapan nilai semester diproses?",jadwal_nilai,jadwal_nilai_5,synthetic_template,test
+Boleh tahu deadline dosen memasukkan nilai?,jadwal_nilai,jadwal_nilai_4,synthetic_template,validation
+Saya ingin tahu: berapa SKS paling banyak.,batas_sks,batas_sks_5,synthetic_template,test
+"Min, berapa lama boleh cuti?",syarat_cuti,syarat_cuti_5,synthetic_template,test
+"Tolong info, batas waktu protes nilai.",banding_nilai,banding_nilai_2,synthetic_template,train
+hai 😊,greeting,greeting_2,synthetic_template,train
+periode bayar biaya semester ya?,jadwal_ukt,jadwal_ukt_4,synthetic_template,validation
+"Min, batas waktu protes nilai?",banding_nilai,banding_nilai_2,synthetic_template,train
+kapan boleh ikut kompre ya?,ujian_komprehensif,ujian_komprehensif_2,synthetic_template,train
+"Tolong info, jadwal ujian tengah semester.",jadwal_uts,jadwal_uts_2,synthetic_template,train
+"Kak, persyaratan ikut komprehensif?",ujian_komprehensif,ujian_komprehensif_4,synthetic_template,validation
+Saya ingin tahu: jadwal KIP mahasiswa baru.,kip_kuliah,kip_kuliah_4,synthetic_template,validation
+cara daftar KIP?,kip_kuliah,kip_kuliah_2,synthetic_template,train
+batas jumlah SKS semester?,batas_sks,batas_sks_2,synthetic_template,train
+lihat hasil studi lewat apa ya?,cek_khs,cek_khs_5,synthetic_template,test
+Mohon informasi: ada beasiswa apa saja.,jenis_beasiswa,jenis_beasiswa_1,synthetic_template,train
+"Min, cara akses eknows?",akses_lms,akses_lms_1,synthetic_template,train
+Mohon informasi: jadwal KIP mahasiswa baru.,kip_kuliah,kip_kuliah_4,synthetic_template,validation
+"Mau tanya, gimana daftar cuti akademik?",pengajuan_cuti,pengajuan_cuti_4,synthetic_template,validation
+sampai jumpa 😊,closing,closing_3,synthetic_template,train
+syarat cuti kuliah?,syarat_cuti,syarat_cuti_1,synthetic_template,train
+gimana kontrak mata kuliah dong,cara_krs,cara_krs_2,synthetic_template,train
+Saya ingin tahu: waktu perkuliahan semester antara.,jadwal_semester_antara,jadwal_semester_antara_5,synthetic_template,test
+syarat cuti kuliah dong,syarat_cuti,syarat_cuti_1,synthetic_template,train
+"Mau tanya, cara daftar KIP?",kip_kuliah,kip_kuliah_2,synthetic_template,train
+Saya ingin tahu: periode orientasi mahasiswa baru.,jadwal_pbak,jadwal_pbak_4,synthetic_template,validation
+alur pengurusan cuti?,pengajuan_cuti,pengajuan_cuti_5,synthetic_template,test
+"Tolong info, periode bayar biaya semester.",jadwal_ukt,jadwal_ukt_4,synthetic_template,validation
+Mohon informasi: jadwal awal perkuliahan.,jadwal_kuliah,jadwal_kuliah_2,synthetic_template,train
+Boleh tahu kapan masa perkuliahan berakhir?,jadwal_kuliah,jadwal_kuliah_5,synthetic_template,test
+"Tolong info, periode unggah nilai semester.",jadwal_nilai,jadwal_nilai_3,synthetic_template,train
+kapan final exam kampus ya?,jadwal_uas,jadwal_uas_5,synthetic_template,test
+oke cukup kak,closing,closing_5,synthetic_template,test
+Boleh tahu boleh kontrak berapa SKS?,batas_sks,batas_sks_3,synthetic_template,train
+"Mau tanya, berapa kredit untuk lulus sarjana?",syarat_sks_lulus,syarat_sks_lulus_2,synthetic_template,train
+"Mau tanya, akses digilib kampus?",akses_perpustakaan,akses_perpustakaan_2,synthetic_template,train
+"Tolong info, deadline dosen memasukkan nilai.",jadwal_nilai,jadwal_nilai_4,synthetic_template,validation
+"Mau tanya, di mana cari repository skripsi?",akses_perpustakaan,akses_perpustakaan_4,synthetic_template,validation
+"Kak, ada beasiswa apa saja?",jenis_beasiswa,jenis_beasiswa_1,synthetic_template,train
+Mohon informasi: cara lihat KHS.,cek_khs,cek_khs_1,synthetic_template,train
+Boleh tahu portal pendaftaran kuliah kerja nyata?,cara_kkn,cara_kkn_3,synthetic_template,train
+terima kasih deh,closing,closing_1,synthetic_template,train
+cara akses KHS online ya?,cek_khs,cek_khs_4,synthetic_template,validation
+cara akses eknows dong,akses_lms,akses_lms_1,synthetic_template,train
+kapan boleh ikut kompre dong,ujian_komprehensif,ujian_komprehensif_2,synthetic_template,train
+"Kak, kapan nilai semester diproses?",jadwal_nilai,jadwal_nilai_5,synthetic_template,test
+"Min, kapan final exam kampus?",jadwal_uas,jadwal_uas_5,synthetic_template,test
+"Min, cara bayar UKT?",cara_bayar_ukt,cara_bayar_ukt_1,synthetic_template,train
+"Tolong info, portal akademik UIN.",akses_salam,akses_salam_4,synthetic_template,validation
+"Mau tanya, nilai salah bisa banding?",banding_nilai,banding_nilai_3,synthetic_template,train
+Saya ingin tahu: portal pendaftaran kuliah kerja nyata.,cara_kkn,cara_kkn_3,synthetic_template,train
+"Mau tanya, metode pembayaran biaya semester?",cara_bayar_ukt,cara_bayar_ukt_4,synthetic_template,validation
+halo nih,greeting,greeting_1,synthetic_template,train
+"Tolong info, batas jumlah SKS semester.",batas_sks,batas_sks_2,synthetic_template,train
+Saya ingin tahu: total SKS syarat kelulusan.,syarat_sks_lulus,syarat_sks_lulus_3,synthetic_template,train
+periode unggah nilai semester ya?,jadwal_nilai,jadwal_nilai_3,synthetic_template,train
+"Kak, ketentuan sanggah nilai?",banding_nilai,banding_nilai_5,synthetic_template,test
+"Min, kapan mulai kuliah?",jadwal_kuliah,jadwal_kuliah_1,synthetic_template,train
+"Min, di mana buka SALAM?",akses_salam,akses_salam_3,synthetic_template,train
+"Kak, cara kalkulasi IPK?",hitung_ipk,hitung_ipk_5,synthetic_template,test
+Saya ingin tahu: jadwal kuliah semester antara.,jadwal_semester_antara,jadwal_semester_antara_2,synthetic_template,train
+"Mau tanya, daftar beasiswa UIN?",jenis_beasiswa,jenis_beasiswa_3,synthetic_template,train
+terima kasih kak,closing,closing_1,synthetic_template,train
+prosedur mengisi kartu rencana studi dong,cara_krs,cara_krs_5,synthetic_template,test
+"Mau tanya, deadline pengajuan cuti semester?",jadwal_cuti,jadwal_cuti_4,synthetic_template,validation
+"Mau tanya, cara mengajukan cuti?",pengajuan_cuti,pengajuan_cuti_1,synthetic_template,train
+"Mau tanya, kapan boleh ikut kompre?",ujian_komprehensif,ujian_komprehensif_2,synthetic_template,train
+"Mau tanya, periode bayar biaya semester?",jadwal_ukt,jadwal_ukt_4,synthetic_template,validation
+cara mengajukan cuti dong,pengajuan_cuti,pengajuan_cuti_1,synthetic_template,train
+"Kak, semester pendek mulai tanggal berapa?",jadwal_semester_antara,jadwal_semester_antara_4,synthetic_template,validation
+Mohon informasi: waktu kegiatan KKN.,jadwal_kkn,jadwal_kkn_5,synthetic_template,test
+"Min, berapa SKS paling banyak?",batas_sks,batas_sks_5,synthetic_template,test
+Saya ingin tahu: kapan dosen input nilai.,jadwal_nilai,jadwal_nilai_1,synthetic_template,train
+akses digilib kampus dong,akses_perpustakaan,akses_perpustakaan_2,synthetic_template,train
+"Kak, lihat hasil studi lewat apa?",cek_khs,cek_khs_5,synthetic_template,test
+kapan dosen input nilai ya?,jadwal_nilai,jadwal_nilai_1,synthetic_template,train
+"Min, cara akses buku aturan kuliah?",pedoman_akademik,pedoman_akademik_3,synthetic_template,train
+halo admin,greeting,greeting_1,synthetic_template,train
+link buku pedoman akademik?,pedoman_akademik,pedoman_akademik_1,synthetic_template,train
+jadwal KIP mahasiswa baru?,kip_kuliah,kip_kuliah_4,synthetic_template,validation
+jadwal pengisian nilai dong,jadwal_nilai,jadwal_nilai_2,synthetic_template,train
+harga motor bekas?,out_of_scope,out_of_scope_3,synthetic_template,train
+"Min, prediksi skor bola?",out_of_scope,out_of_scope_2,synthetic_template,train
+informasi KIP Kuliah ya?,kip_kuliah,kip_kuliah_1,synthetic_template,train
+"Mau tanya, cara banding nilai?",banding_nilai,banding_nilai_1,synthetic_template,train
+kapan ospek kampus ya?,jadwal_pbak,jadwal_pbak_5,synthetic_template,test
+cara lihat KHS?,cek_khs,cek_khs_1,synthetic_template,train
+"Kak, di mana unduh panduan akademik?",pedoman_akademik,pedoman_akademik_2,synthetic_template,train
+boleh kontrak berapa SKS?,batas_sks,batas_sks_3,synthetic_template,train
+kapan PBAK ya?,jadwal_pbak,jadwal_pbak_1,synthetic_template,train
+jumlah SKS tamat kuliah?,syarat_sks_lulus,syarat_sks_lulus_4,synthetic_template,validation
+"Tolong info, kapan dosen input nilai.",jadwal_nilai,jadwal_nilai_1,synthetic_template,train
+Boleh tahu prosedur permohonan cuti?,pengajuan_cuti,pengajuan_cuti_2,synthetic_template,train
+dokumen peraturan akademik?,pedoman_akademik,pedoman_akademik_5,synthetic_template,test
+"Tolong info, dokumen peraturan akademik.",pedoman_akademik,pedoman_akademik_5,synthetic_template,test
+"Tolong info, kapan ujian tengah kuliah.",jadwal_uts,jadwal_uts_5,synthetic_template,test
+Mohon informasi: periode pendaftaran cuti.,jadwal_cuti,jadwal_cuti_3,synthetic_template,train
+"Min, kapan masa perkuliahan berakhir?",jadwal_kuliah,jadwal_kuliah_5,synthetic_template,test
+"Tolong info, portal pendaftaran KIP.",kip_kuliah,kip_kuliah_5,synthetic_template,test
+"Min, total SKS syarat kelulusan?",syarat_sks_lulus,syarat_sks_lulus_3,synthetic_template,train
+"Mau tanya, prosedur transfer UKT?",cara_bayar_ukt,cara_bayar_ukt_5,synthetic_template,test
+jadwal ujian tengah semester ya?,jadwal_uts,jadwal_uts_2,synthetic_template,train
+Mohon informasi: jadwal kuliah semester antara.,jadwal_semester_antara,jadwal_semester_antara_2,synthetic_template,train
+"Kak, jadwal kuliah semester antara?",jadwal_semester_antara,jadwal_semester_antara_2,synthetic_template,train
+"Mau tanya, cara kalkulasi IPK?",hitung_ipk,hitung_ipk_5,synthetic_template,test
+Mohon informasi: deadline dosen memasukkan nilai.,jadwal_nilai,jadwal_nilai_4,synthetic_template,validation
+cara ambil matkul di SALAM ya?,cara_krs,cara_krs_4,synthetic_template,validation
+Mohon informasi: kapan KKN.,jadwal_kkn,jadwal_kkn_1,synthetic_template,train
+"Tolong info, pilihan beasiswa mahasiswa.",jenis_beasiswa,jenis_beasiswa_4,synthetic_template,validation
+"Mau tanya, di mana materi kuliah online?",akses_lms,akses_lms_4,synthetic_template,validation
+oke cukup min,closing,closing_5,synthetic_template,test
+berapa SKS paling banyak ya?,batas_sks,batas_sks_5,synthetic_template,test
+metode pembayaran biaya semester ya?,cara_bayar_ukt,cara_bayar_ukt_4,synthetic_template,validation
+platform e learning kampus ya?,akses_lms,akses_lms_2,synthetic_template,train
+Mohon informasi: URL sistem akademik.,akses_salam,akses_salam_5,synthetic_template,test
+cara hitung IPK ya?,hitung_ipk,hitung_ipk_1,synthetic_template,train
+Boleh tahu syarat ujian komprehensif?,ujian_komprehensif,ujian_komprehensif_1,synthetic_template,train
+Mohon informasi: KKN mulai tanggal berapa.,jadwal_kkn,jadwal_kkn_4,synthetic_template,validation
+Mohon informasi: akses koleksi digital perpustakaan.,akses_perpustakaan,akses_perpustakaan_5,synthetic_template,test
+kapan bayar UKT?,jadwal_ukt,jadwal_ukt_1,synthetic_template,train
+kapan pengajuan cuti dibuka ya?,jadwal_cuti,jadwal_cuti_1,synthetic_template,train
+"Kak, metode pembayaran biaya semester?",cara_bayar_ukt,cara_bayar_ukt_4,synthetic_template,validation
+"Mau tanya, cara lihat KHS?",cek_khs,cek_khs_1,synthetic_template,train
+portal pendaftaran KIP ya?,kip_kuliah,kip_kuliah_5,synthetic_template,test
+"Kak, deadline uang kuliah?",jadwal_ukt,jadwal_ukt_2,synthetic_template,train
+"Min, metode pembayaran biaya semester?",cara_bayar_ukt,cara_bayar_ukt_4,synthetic_template,validation
+"Kak, berapa kredit untuk lulus sarjana?",syarat_sks_lulus,syarat_sks_lulus_2,synthetic_template,train
+minimal SKS untuk menyelesaikan S1 ya?,syarat_sks_lulus,syarat_sks_lulus_5,synthetic_template,test
+"Tolong info, apa syarat daftar kompre.",ujian_komprehensif,ujian_komprehensif_5,synthetic_template,test
+"Kak, periode orientasi mahasiswa baru?",jadwal_pbak,jadwal_pbak_4,synthetic_template,validation
+"Mau tanya, batas waktu kontrak KRS?",jadwal_krs,jadwal_krs_4,synthetic_template,validation
+rekomendasi film horor ya?,out_of_scope,out_of_scope_5,synthetic_template,test
+Mohon informasi: periode belajar semester.,jadwal_kuliah,jadwal_kuliah_3,synthetic_template,train
+"Tolong info, di mana materi kuliah online.",akses_lms,akses_lms_4,synthetic_template,validation
+"Kak, link buku pedoman akademik?",pedoman_akademik,pedoman_akademik_1,synthetic_template,train
+"Tolong info, surat cuti diajukan ke siapa.",pengajuan_cuti,pengajuan_cuti_3,synthetic_template,train
+"Mau tanya, minimal SKS untuk cuti?",syarat_cuti,syarat_cuti_2,synthetic_template,train
+"Mau tanya, cara akses eknows?",akses_lms,akses_lms_1,synthetic_template,train
+siapa yang boleh cuti dong,syarat_cuti,syarat_cuti_4,synthetic_template,validation
+Boleh tahu ketentuan ujian kompre?,ujian_komprehensif,ujian_komprehensif_3,synthetic_template,train
+batas waktu protes nilai ya?,banding_nilai,banding_nilai_2,synthetic_template,train
+"Kak, siapa yang boleh cuti?",syarat_cuti,syarat_cuti_4,synthetic_template,validation
+Mohon informasi: kapan kontrak matkul.,jadwal_krs,jadwal_krs_2,synthetic_template,train
+"Kak, prosedur mengisi kartu rencana studi?",cara_krs,cara_krs_5,synthetic_template,test
+di mana unduh panduan akademik ya?,pedoman_akademik,pedoman_akademik_2,synthetic_template,train
+periode ujian akhir dong,jadwal_uas,jadwal_uas_4,synthetic_template,validation
+prosedur transfer UKT?,cara_bayar_ukt,cara_bayar_ukt_5,synthetic_template,test
+jadwal awal perkuliahan?,jadwal_kuliah,jadwal_kuliah_2,synthetic_template,train
+Boleh tahu cara cari buku perpustakaan?,akses_perpustakaan,akses_perpustakaan_1,synthetic_template,train
+Boleh tahu kapan nilai semester diproses?,jadwal_nilai,jadwal_nilai_5,synthetic_template,test
+"Tolong info, deadline uang kuliah.",jadwal_ukt,jadwal_ukt_2,synthetic_template,train
+"Min, waktu kegiatan KKN?",jadwal_kkn,jadwal_kkn_5,synthetic_template,test
+"Tolong info, jadwal kuliah kerja nyata.",jadwal_kkn,jadwal_kkn_2,synthetic_template,train
+kapan isi KRS dong,jadwal_krs,jadwal_krs_1,synthetic_template,train
+"Kak, di mana input KRS?",cara_krs,cara_krs_3,synthetic_template,train
+Saya ingin tahu: cara merawat kucing.,out_of_scope,out_of_scope_4,synthetic_template,validation
+"Min, alamat web akademik?",akses_salam,akses_salam_2,synthetic_template,train
+Boleh tahu syarat cuti kuliah?,syarat_cuti,syarat_cuti_1,synthetic_template,train
+total SKS syarat kelulusan ya?,syarat_sks_lulus,syarat_sks_lulus_3,synthetic_template,train
+"Kak, periode SP kampus?",jadwal_semester_antara,jadwal_semester_antara_3,synthetic_template,train
+makasih banyak ya,closing,closing_2,synthetic_template,train
+"Min, kapan bayar UKT?",jadwal_ukt,jadwal_ukt_1,synthetic_template,train
+Mohon informasi: prediksi skor bola.,out_of_scope,out_of_scope_2,synthetic_template,train
+"Mau tanya, jadwal KIP mahasiswa baru?",kip_kuliah,kip_kuliah_4,synthetic_template,validation
+"Tolong info, platform e learning kampus.",akses_lms,akses_lms_2,synthetic_template,train
+Saya ingin tahu: prosedur mengisi kartu rencana studi.,cara_krs,cara_krs_5,synthetic_template,test
+batas waktu kontrak KRS ya?,jadwal_krs,jadwal_krs_4,synthetic_template,validation
+"Min, kapan UTS?",jadwal_uts,jadwal_uts_1,synthetic_template,train
+di mana cari repository skripsi ya?,akses_perpustakaan,akses_perpustakaan_4,synthetic_template,validation
+periode pengisian KRS tanggal berapa ya?,jadwal_krs,jadwal_krs_3,synthetic_template,train
+Mohon informasi: di mana buka SALAM.,akses_salam,akses_salam_3,synthetic_template,train
+Boleh tahu jadwal pembayaran UKT?,jadwal_ukt,jadwal_ukt_3,synthetic_template,train
+jadwal pengenalan kampus ya?,jadwal_pbak,jadwal_pbak_2,synthetic_template,train
+Saya ingin tahu: kapan isi KRS.,jadwal_krs,jadwal_krs_1,synthetic_template,train
+ada beasiswa apa saja dong,jenis_beasiswa,jenis_beasiswa_1,synthetic_template,train
+"Mau tanya, perhitungan IPK dari nilai dan SKS?",hitung_ipk,hitung_ipk_4,synthetic_template,validation
+Saya ingin tahu: ada beasiswa apa saja.,jenis_beasiswa,jenis_beasiswa_1,synthetic_template,train
+Boleh tahu di mana unduh panduan akademik?,pedoman_akademik,pedoman_akademik_2,synthetic_template,train
+"Kak, periode belajar semester?",jadwal_kuliah,jadwal_kuliah_3,synthetic_template,train
+"Kak, waktu perkuliahan semester antara?",jadwal_semester_antara,jadwal_semester_antara_5,synthetic_template,test
+"Kak, cara akses eknows?",akses_lms,akses_lms_1,synthetic_template,train
+"Min, jadwal KIP mahasiswa baru?",kip_kuliah,kip_kuliah_4,synthetic_template,validation
+"Mau tanya, kapan masa perkuliahan berakhir?",jadwal_kuliah,jadwal_kuliah_5,synthetic_template,test
+"Tolong info, ketentuan sanggah nilai.",banding_nilai,banding_nilai_5,synthetic_template,test
+Mohon informasi: gimana daftar cuti akademik.,pengajuan_cuti,pengajuan_cuti_4,synthetic_template,validation
+"Mau tanya, kapan ospek kampus?",jadwal_pbak,jadwal_pbak_5,synthetic_template,test
+daftar beasiswa UIN?,jenis_beasiswa,jenis_beasiswa_3,synthetic_template,train
+Boleh tahu ada beasiswa apa saja?,jenis_beasiswa,jenis_beasiswa_1,synthetic_template,train
+"Min, di mana materi kuliah online?",akses_lms,akses_lms_4,synthetic_template,validation
+Boleh tahu portal katalog buku UIN?,akses_perpustakaan,akses_perpustakaan_3,synthetic_template,train
+cara daftar KKN ya?,cara_kkn,cara_kkn_1,synthetic_template,train
+Mohon informasi: kapan semester pendek.,jadwal_semester_antara,jadwal_semester_antara_1,synthetic_template,train
+LMS UIN apa dong,akses_lms,akses_lms_3,synthetic_template,train
+"Tolong info, ketentuan cuti akademik.",syarat_cuti,syarat_cuti_3,synthetic_template,train
+Saya ingin tahu: gimana login aplikasi KKN.,cara_kkn,cara_kkn_2,synthetic_template,train
+di mana materi kuliah online?,akses_lms,akses_lms_4,synthetic_template,validation
+dadah min,closing,closing_4,synthetic_template,validation
+pedoman akademik FST ada di mana?,pedoman_akademik,pedoman_akademik_4,synthetic_template,validation
+Saya ingin tahu: kapan ospek kampus.,jadwal_pbak,jadwal_pbak_5,synthetic_template,test
+Mohon informasi: batas jumlah SKS semester.,batas_sks,batas_sks_2,synthetic_template,train
+Saya ingin tahu: daftar beasiswa UIN.,jenis_beasiswa,jenis_beasiswa_3,synthetic_template,train
+portal pendaftaran KIP?,kip_kuliah,kip_kuliah_5,synthetic_template,test
+Saya ingin tahu: jumlah SKS tamat kuliah.,syarat_sks_lulus,syarat_sks_lulus_4,synthetic_template,validation
+prosedur mengisi kartu rencana studi ya?,cara_krs,cara_krs_5,synthetic_template,test
+"Kak, kapan ospek kampus?",jadwal_pbak,jadwal_pbak_5,synthetic_template,test
+Saya ingin tahu: langkah awal registrasi KKN.,cara_kkn,cara_kkn_5,synthetic_template,test
+"Min, periode bayar biaya semester?",jadwal_ukt,jadwal_ukt_4,synthetic_template,validation
+syarat cuti kuliah ya?,syarat_cuti,syarat_cuti_1,synthetic_template,train
+"Kak, portal pembelajaran daring?",akses_lms,akses_lms_5,synthetic_template,test
+dokumen peraturan akademik dong,pedoman_akademik,pedoman_akademik_5,synthetic_template,test
+waktu perkuliahan semester antara dong,jadwal_semester_antara,jadwal_semester_antara_5,synthetic_template,test
+Boleh tahu periode unggah nilai semester?,jadwal_nilai,jadwal_nilai_3,synthetic_template,train
+"Min, akses digilib kampus?",akses_perpustakaan,akses_perpustakaan_2,synthetic_template,train
+Mohon informasi: akses digilib kampus.,akses_perpustakaan,akses_perpustakaan_2,synthetic_template,train
+"Kak, dokumen peraturan akademik?",pedoman_akademik,pedoman_akademik_5,synthetic_template,test
+Boleh tahu kapan ospek kampus?,jadwal_pbak,jadwal_pbak_5,synthetic_template,test
+"Mau tanya, bayar UKT lewat apa?",cara_bayar_ukt,cara_bayar_ukt_3,synthetic_template,train
+gimana menghitung IPK ya?,hitung_ipk,hitung_ipk_3,synthetic_template,train
+"Kak, kapan dosen input nilai?",jadwal_nilai,jadwal_nilai_1,synthetic_template,train
+"Min, bagaimana cara mengisi KRS?",cara_krs,cara_krs_1,synthetic_template,train
+Boleh tahu PBAK tanggal berapa?,jadwal_pbak,jadwal_pbak_3,synthetic_template,train
+Boleh tahu batas waktu kontrak KRS?,jadwal_krs,jadwal_krs_4,synthetic_template,validation
+Mohon informasi: portal pendaftaran KIP.,kip_kuliah,kip_kuliah_5,synthetic_template,test
+"Kak, deadline dosen memasukkan nilai?",jadwal_nilai,jadwal_nilai_4,synthetic_template,validation
+akses koleksi digital perpustakaan ya?,akses_perpustakaan,akses_perpustakaan_5,synthetic_template,test
+"Tolong info, cara akses eknows.",akses_lms,akses_lms_1,synthetic_template,train
+"Mau tanya, dokumen peraturan akademik?",pedoman_akademik,pedoman_akademik_5,synthetic_template,test
+"Kak, limit kredit kuliah?",batas_sks,batas_sks_4,synthetic_template,validation
+Boleh tahu alamat web akademik?,akses_salam,akses_salam_2,synthetic_template,train
+"Mau tanya, kapan UAS?",jadwal_uas,jadwal_uas_1,synthetic_template,train
+"Tolong info, periode pendaftaran cuti.",jadwal_cuti,jadwal_cuti_3,synthetic_template,train
+prediksi skor bola ya?,out_of_scope,out_of_scope_2,synthetic_template,train
+"Min, periode pelaksanaan KKN?",jadwal_kkn,jadwal_kkn_3,synthetic_template,train
+"Mau tanya, ketentuan sanggah nilai?",banding_nilai,banding_nilai_5,synthetic_template,test
+portal pendaftaran kuliah kerja nyata ya?,cara_kkn,cara_kkn_3,synthetic_template,train
+pilihan beasiswa mahasiswa dong,jenis_beasiswa,jenis_beasiswa_4,synthetic_template,validation
+"Min, kapan ospek kampus?",jadwal_pbak,jadwal_pbak_5,synthetic_template,test
+cara kalkulasi IPK dong,hitung_ipk,hitung_ipk_5,synthetic_template,test
+"Mau tanya, link buku pedoman akademik?",pedoman_akademik,pedoman_akademik_1,synthetic_template,train
+Mohon informasi: perhitungan IPK dari nilai dan SKS.,hitung_ipk,hitung_ipk_4,synthetic_template,validation
+"Min, kapan pengajuan cuti dibuka?",jadwal_cuti,jadwal_cuti_1,synthetic_template,train
+Mohon informasi: alamat web akademik.,akses_salam,akses_salam_2,synthetic_template,train
+Boleh tahu cara daftar KIP?,kip_kuliah,kip_kuliah_2,synthetic_template,train
+jadwal kuliah kerja nyata ya?,jadwal_kkn,jadwal_kkn_2,synthetic_template,train
+Saya ingin tahu: minimal SKS untuk menyelesaikan S1.,syarat_sks_lulus,syarat_sks_lulus_5,synthetic_template,test
+Mohon informasi: kapan pengajuan cuti dibuka.,jadwal_cuti,jadwal_cuti_1,synthetic_template,train
+Mohon informasi: akses akun KKN.,cara_kkn,cara_kkn_4,synthetic_template,validation
+jadwal KRS semester ini ya?,jadwal_krs,jadwal_krs_5,synthetic_template,test
+Boleh tahu kapan bayar UKT?,jadwal_ukt,jadwal_ukt_1,synthetic_template,train
+Saya ingin tahu: cara akses buku aturan kuliah.,pedoman_akademik,pedoman_akademik_3,synthetic_template,train
+Mohon informasi: ketentuan cuti akademik.,syarat_cuti,syarat_cuti_3,synthetic_template,train
+oke cukup ya,closing,closing_5,synthetic_template,test
+cara kalkulasi IPK ya?,hitung_ipk,hitung_ipk_5,synthetic_template,test
+"Min, portal katalog buku UIN?",akses_perpustakaan,akses_perpustakaan_3,synthetic_template,train
+"Tolong info, rumus indeks prestasi kumulatif.",hitung_ipk,hitung_ipk_2,synthetic_template,train
+Boleh tahu periode orientasi mahasiswa baru?,jadwal_pbak,jadwal_pbak_4,synthetic_template,validation
+Saya ingin tahu: jadwal cuti semester.,jadwal_cuti,jadwal_cuti_2,synthetic_template,train
+oke cukup semuanya,closing,closing_5,synthetic_template,test
+cara bayar UKT dong,cara_bayar_ukt,cara_bayar_ukt_1,synthetic_template,train
+halo deh,greeting,greeting_1,synthetic_template,train
+Saya ingin tahu: jadwal KRS semester ini.,jadwal_krs,jadwal_krs_5,synthetic_template,test
+Boleh tahu waktu kegiatan KKN?,jadwal_kkn,jadwal_kkn_5,synthetic_template,test
+Boleh tahu deadline pengajuan cuti semester?,jadwal_cuti,jadwal_cuti_4,synthetic_template,validation
+gimana buka kartu hasil studi?,cek_khs,cek_khs_3,synthetic_template,train
+"Mau tanya, deadline uang kuliah?",jadwal_ukt,jadwal_ukt_2,synthetic_template,train
+jenis bantuan pendidikan kampus dong,jenis_beasiswa,jenis_beasiswa_2,synthetic_template,train
+akses akun KKN ya?,cara_kkn,cara_kkn_4,synthetic_template,validation
+makasih banyak semuanya,closing,closing_2,synthetic_template,train
+"Mau tanya, macam program beasiswa?",jenis_beasiswa,jenis_beasiswa_5,synthetic_template,test
+"Tolong info, pedoman akademik FST ada di mana.",pedoman_akademik,pedoman_akademik_4,synthetic_template,validation
+"Kak, cara lihat KHS?",cek_khs,cek_khs_1,synthetic_template,train
+"Mau tanya, syarat ujian komprehensif?",ujian_komprehensif,ujian_komprehensif_1,synthetic_template,train
+Saya ingin tahu: di mana unduh panduan akademik.,pedoman_akademik,pedoman_akademik_2,synthetic_template,train
+"Kak, kapan kontrak matkul?",jadwal_krs,jadwal_krs_2,synthetic_template,train
+Mohon informasi: jenis bantuan pendidikan kampus.,jenis_beasiswa,jenis_beasiswa_2,synthetic_template,train
+link buku pedoman akademik ya?,pedoman_akademik,pedoman_akademik_1,synthetic_template,train
+"Tolong info, gimana menghitung IPK.",hitung_ipk,hitung_ipk_3,synthetic_template,train
+Saya ingin tahu: di mana cek nilai semester.,cek_khs,cek_khs_2,synthetic_template,train
+"Kak, berapa lama boleh cuti?",syarat_cuti,syarat_cuti_5,synthetic_template,test
+waktu perkuliahan semester antara?,jadwal_semester_antara,jadwal_semester_antara_5,synthetic_template,test
+"Tolong info, di mana cek nilai semester.",cek_khs,cek_khs_2,synthetic_template,train
+"Mau tanya, portal pendaftaran kuliah kerja nyata?",cara_kkn,cara_kkn_3,synthetic_template,train
+Saya ingin tahu: pilihan beasiswa mahasiswa.,jenis_beasiswa,jenis_beasiswa_4,synthetic_template,validation
+URL sistem akademik dong,akses_salam,akses_salam_5,synthetic_template,test
+"Tolong info, kapan pengajuan cuti dibuka.",jadwal_cuti,jadwal_cuti_1,synthetic_template,train
+jadwal pembayaran UKT dong,jadwal_ukt,jadwal_ukt_3,synthetic_template,train
+tanggal pengurusan cuti?,jadwal_cuti,jadwal_cuti_5,synthetic_template,test
+"Min, akses koleksi digital perpustakaan?",akses_perpustakaan,akses_perpustakaan_5,synthetic_template,test
+kapan nilai semester diproses ya?,jadwal_nilai,jadwal_nilai_5,synthetic_template,test
+terima kasih,closing,closing_1,synthetic_template,train
+"Min, batas waktu kontrak KRS?",jadwal_krs,jadwal_krs_4,synthetic_template,validation
+cara ambil matkul di SALAM?,cara_krs,cara_krs_4,synthetic_template,validation
+Saya ingin tahu: KKN mulai tanggal berapa.,jadwal_kkn,jadwal_kkn_4,synthetic_template,validation
+"Mau tanya, periode unggah nilai semester?",jadwal_nilai,jadwal_nilai_3,synthetic_template,train
+periode mid semester dong,jadwal_uts,jadwal_uts_4,synthetic_template,validation
+Mohon informasi: berapa kredit untuk lulus sarjana.,syarat_sks_lulus,syarat_sks_lulus_2,synthetic_template,train
+Mohon informasi: ketentuan sanggah nilai.,banding_nilai,banding_nilai_5,synthetic_template,test
+Mohon informasi: periode mid semester.,jadwal_uts,jadwal_uts_4,synthetic_template,validation
+persyaratan ikut komprehensif ya?,ujian_komprehensif,ujian_komprehensif_4,synthetic_template,validation
+"Mau tanya, platform e learning kampus?",akses_lms,akses_lms_2,synthetic_template,train
+selamat pagi nih,greeting,greeting_4,synthetic_template,validation
+"Kak, portal pendaftaran KIP?",kip_kuliah,kip_kuliah_5,synthetic_template,test
+minimal SKS untuk cuti ya?,syarat_cuti,syarat_cuti_2,synthetic_template,train
+Saya ingin tahu: informasi KIP Kuliah.,kip_kuliah,kip_kuliah_1,synthetic_template,train
+Mohon informasi: kapan boleh ikut kompre.,ujian_komprehensif,ujian_komprehensif_2,synthetic_template,train
+"Min, jumlah SKS tamat kuliah?",syarat_sks_lulus,syarat_sks_lulus_4,synthetic_template,validation
+"Min, ketentuan sanggah nilai?",banding_nilai,banding_nilai_5,synthetic_template,test
+Saya ingin tahu: cara ambil matkul di SALAM.,cara_krs,cara_krs_4,synthetic_template,validation
+assalamualaikum,greeting,greeting_3,synthetic_template,train
+"Mau tanya, prosedur mengisi kartu rencana studi?",cara_krs,cara_krs_5,synthetic_template,test
+minimal SKS untuk cuti?,syarat_cuti,syarat_cuti_2,synthetic_template,train
+persyaratan ikut komprehensif dong,ujian_komprehensif,ujian_komprehensif_4,synthetic_template,validation
+syarat ujian komprehensif ya?,ujian_komprehensif,ujian_komprehensif_1,synthetic_template,train
+Mohon informasi: jadwal pembayaran UKT.,jadwal_ukt,jadwal_ukt_3,synthetic_template,train
+jadwal cuti semester?,jadwal_cuti,jadwal_cuti_2,synthetic_template,train
+UTS mulai tanggal berapa?,jadwal_uts,jadwal_uts_3,synthetic_template,train
+periode SP kampus ya?,jadwal_semester_antara,jadwal_semester_antara_3,synthetic_template,train
+surat cuti diajukan ke siapa dong,pengajuan_cuti,pengajuan_cuti_3,synthetic_template,train
+Mohon informasi: cara akses buku aturan kuliah.,pedoman_akademik,pedoman_akademik_3,synthetic_template,train
+periode pengisian KRS tanggal berapa dong,jadwal_krs,jadwal_krs_3,synthetic_template,train
+Boleh tahu gimana pembayaran uang kuliah?,cara_bayar_ukt,cara_bayar_ukt_2,synthetic_template,train
+halo ya,greeting,greeting_1,synthetic_template,train
+"Kak, alamat web akademik?",akses_salam,akses_salam_2,synthetic_template,train
+"Tolong info, cara bayar UKT.",cara_bayar_ukt,cara_bayar_ukt_1,synthetic_template,train
+"Kak, KKN mulai tanggal berapa?",jadwal_kkn,jadwal_kkn_4,synthetic_template,validation
+"Min, UTS mulai tanggal berapa?",jadwal_uts,jadwal_uts_3,synthetic_template,train
+Saya ingin tahu: rekomendasi film horor.,out_of_scope,out_of_scope_5,synthetic_template,test
+"Tolong info, di mana buka SALAM.",akses_salam,akses_salam_3,synthetic_template,train
+di mana cari repository skripsi dong,akses_perpustakaan,akses_perpustakaan_4,synthetic_template,validation
+"Tolong info, cara cari buku perpustakaan.",akses_perpustakaan,akses_perpustakaan_1,synthetic_template,train
+"Mau tanya, surat cuti diajukan ke siapa?",pengajuan_cuti,pengajuan_cuti_3,synthetic_template,train
+cara mengajukan cuti ya?,pengajuan_cuti,pengajuan_cuti_1,synthetic_template,train
+"Mau tanya, rumus indeks prestasi kumulatif?",hitung_ipk,hitung_ipk_2,synthetic_template,train
+Mohon informasi: alur pengurusan cuti.,pengajuan_cuti,pengajuan_cuti_5,synthetic_template,test
+berapa kredit untuk lulus sarjana dong,syarat_sks_lulus,syarat_sks_lulus_2,synthetic_template,train
+Saya ingin tahu: platform e learning kampus.,akses_lms,akses_lms_2,synthetic_template,train
+makasih banyak min,closing,closing_2,synthetic_template,train
+jadwal kuliah semester antara dong,jadwal_semester_antara,jadwal_semester_antara_2,synthetic_template,train
+"Mau tanya, prosedur permohonan cuti?",pengajuan_cuti,pengajuan_cuti_2,synthetic_template,train
+terima kasih ya,closing,closing_1,synthetic_template,train
+"Kak, daftar beasiswa UIN?",jenis_beasiswa,jenis_beasiswa_3,synthetic_template,train
+periode unggah nilai semester dong,jadwal_nilai,jadwal_nilai_3,synthetic_template,train
+prosedur transfer UKT ya?,cara_bayar_ukt,cara_bayar_ukt_5,synthetic_template,test
+"Tolong info, UAS mulai tanggal berapa.",jadwal_uas,jadwal_uas_3,synthetic_template,train
+"Kak, platform e learning kampus?",akses_lms,akses_lms_2,synthetic_template,train
+Boleh tahu minimal SKS untuk menyelesaikan S1?,syarat_sks_lulus,syarat_sks_lulus_5,synthetic_template,test
+boleh kontrak berapa SKS ya?,batas_sks,batas_sks_3,synthetic_template,train
+Mohon informasi: informasi KIP Kuliah.,kip_kuliah,kip_kuliah_1,synthetic_template,train
+"Kak, informasi KIP Kuliah?",kip_kuliah,kip_kuliah_1,synthetic_template,train
+"Min, informasi KIP Kuliah?",kip_kuliah,kip_kuliah_1,synthetic_template,train
+"Mau tanya, total SKS syarat kelulusan?",syarat_sks_lulus,syarat_sks_lulus_3,synthetic_template,train
+permisi 😊,greeting,greeting_5,synthetic_template,test
+akses akun KKN dong,cara_kkn,cara_kkn_4,synthetic_template,validation
+batas waktu kontrak KRS dong,jadwal_krs,jadwal_krs_4,synthetic_template,validation
+"Kak, langkah awal registrasi KKN?",cara_kkn,cara_kkn_5,synthetic_template,test
+kapan KKN dong,jadwal_kkn,jadwal_kkn_1,synthetic_template,train
+resep nasi goreng dong,out_of_scope,out_of_scope_1,synthetic_template,train
+"Mau tanya, ketentuan ujian kompre?",ujian_komprehensif,ujian_komprehensif_3,synthetic_template,train
+"Tolong info, cara merawat kucing.",out_of_scope,out_of_scope_4,synthetic_template,validation
+"Min, tanggal pengurusan cuti?",jadwal_cuti,jadwal_cuti_5,synthetic_template,test
+Saya ingin tahu: jadwal ujian akhir semester.,jadwal_uas,jadwal_uas_2,synthetic_template,train
+jadwal pengisian nilai ya?,jadwal_nilai,jadwal_nilai_2,synthetic_template,train
+"Mau tanya, waktu kegiatan KKN?",jadwal_kkn,jadwal_kkn_5,synthetic_template,test
+"Kak, jadwal kuliah kerja nyata?",jadwal_kkn,jadwal_kkn_2,synthetic_template,train
+cara akses buku aturan kuliah?,pedoman_akademik,pedoman_akademik_3,synthetic_template,train
+"Mau tanya, kapan mulai kuliah?",jadwal_kuliah,jadwal_kuliah_1,synthetic_template,train
+Saya ingin tahu: alur pengurusan cuti.,pengajuan_cuti,pengajuan_cuti_5,synthetic_template,test
+PBAK tanggal berapa ya?,jadwal_pbak,jadwal_pbak_3,synthetic_template,train
+Saya ingin tahu: gimana daftar cuti akademik.,pengajuan_cuti,pengajuan_cuti_4,synthetic_template,validation
+"Min, batas jumlah SKS semester?",batas_sks,batas_sks_2,synthetic_template,train
+informasi KIP Kuliah?,kip_kuliah,kip_kuliah_1,synthetic_template,train
+sampai jumpa!,closing,closing_3,synthetic_template,train
+Boleh tahu daftar beasiswa UIN?,jenis_beasiswa,jenis_beasiswa_3,synthetic_template,train
+permisi admin,greeting,greeting_5,synthetic_template,test
+Boleh tahu periode SP kampus?,jadwal_semester_antara,jadwal_semester_antara_3,synthetic_template,train
+berapa kredit untuk lulus sarjana ya?,syarat_sks_lulus,syarat_sks_lulus_2,synthetic_template,train
+"Mau tanya, kapan ujian tengah kuliah?",jadwal_uts,jadwal_uts_5,synthetic_template,test
+alamat web akademik?,akses_salam,akses_salam_2,synthetic_template,train
+"Mau tanya, periode pengisian KRS tanggal berapa?",jadwal_krs,jadwal_krs_3,synthetic_template,train
+"Tolong info, harga motor bekas.",out_of_scope,out_of_scope_3,synthetic_template,train
+"Tolong info, minimal SKS lulus S1.",syarat_sks_lulus,syarat_sks_lulus_1,synthetic_template,train
+"Kak, gimana buka kartu hasil studi?",cek_khs,cek_khs_3,synthetic_template,train
+"Kak, PBAK tanggal berapa?",jadwal_pbak,jadwal_pbak_3,synthetic_template,train
+portal pembelajaran daring ya?,akses_lms,akses_lms_5,synthetic_template,test
+Saya ingin tahu: cara hitung IPK.,hitung_ipk,hitung_ipk_1,synthetic_template,train
+"Kak, jenis bantuan pendidikan kampus?",jenis_beasiswa,jenis_beasiswa_2,synthetic_template,train
+Saya ingin tahu: persyaratan ikut komprehensif.,ujian_komprehensif,ujian_komprehensif_4,synthetic_template,validation
+"Tolong info, portal pendaftaran kuliah kerja nyata.",cara_kkn,cara_kkn_3,synthetic_template,train
+"Min, kapan PBAK?",jadwal_pbak,jadwal_pbak_1,synthetic_template,train
+assalamualaikum deh,greeting,greeting_3,synthetic_template,train
+kapan nilai semester diproses?,jadwal_nilai,jadwal_nilai_5,synthetic_template,test
+"Tolong info, gimana buka kartu hasil studi.",cek_khs,cek_khs_3,synthetic_template,train
+bayar UKT lewat apa?,cara_bayar_ukt,cara_bayar_ukt_3,synthetic_template,train
+Boleh tahu bayar UKT lewat apa?,cara_bayar_ukt,cara_bayar_ukt_3,synthetic_template,train
+gimana buka kartu hasil studi dong,cek_khs,cek_khs_3,synthetic_template,train
+Mohon informasi: boleh kontrak berapa SKS.,batas_sks,batas_sks_3,synthetic_template,train
+"Min, waktu perkuliahan semester antara?",jadwal_semester_antara,jadwal_semester_antara_5,synthetic_template,test
+Mohon informasi: portal akademik UIN.,akses_salam,akses_salam_4,synthetic_template,validation
+"Mau tanya, cara akses buku aturan kuliah?",pedoman_akademik,pedoman_akademik_3,synthetic_template,train
+"Min, berapa kredit untuk lulus sarjana?",syarat_sks_lulus,syarat_sks_lulus_2,synthetic_template,train
+Boleh tahu kapan final exam kampus?,jadwal_uas,jadwal_uas_5,synthetic_template,test
+kapan mulai kuliah?,jadwal_kuliah,jadwal_kuliah_1,synthetic_template,train
+macam program beasiswa ya?,jenis_beasiswa,jenis_beasiswa_5,synthetic_template,test
+"Kak, periode unggah nilai semester?",jadwal_nilai,jadwal_nilai_3,synthetic_template,train
+terakhir bayar UKT tanggal berapa ya?,jadwal_ukt,jadwal_ukt_5,synthetic_template,test
+Mohon informasi: periode SP kampus.,jadwal_semester_antara,jadwal_semester_antara_3,synthetic_template,train
+Boleh tahu kapan KKN?,jadwal_kkn,jadwal_kkn_1,synthetic_template,train
+Saya ingin tahu: kapan UAS.,jadwal_uas,jadwal_uas_1,synthetic_template,train
+"Mau tanya, periode pelaksanaan KKN?",jadwal_kkn,jadwal_kkn_3,synthetic_template,train
+bayar UKT lewat apa ya?,cara_bayar_ukt,cara_bayar_ukt_3,synthetic_template,train
+Saya ingin tahu: waktu kegiatan KKN.,jadwal_kkn,jadwal_kkn_5,synthetic_template,test
+cara lihat KHS ya?,cek_khs,cek_khs_1,synthetic_template,train
+Mohon informasi: cara daftar KKN.,cara_kkn,cara_kkn_1,synthetic_template,train
+link SALAM apa dong,akses_salam,akses_salam_1,synthetic_template,train
+Mohon informasi: batas waktu kontrak KRS.,jadwal_krs,jadwal_krs_4,synthetic_template,validation
+Saya ingin tahu: gimana kontrak mata kuliah.,cara_krs,cara_krs_2,synthetic_template,train
+"Mau tanya, deadline dosen memasukkan nilai?",jadwal_nilai,jadwal_nilai_4,synthetic_template,validation
+permisi!,greeting,greeting_5,synthetic_template,test
+Boleh tahu kapan mulai kuliah?,jadwal_kuliah,jadwal_kuliah_1,synthetic_template,train
+"Min, prosedur mengisi kartu rencana studi?",cara_krs,cara_krs_5,synthetic_template,test
+Mohon informasi: langkah awal registrasi KKN.,cara_kkn,cara_kkn_5,synthetic_template,test
+"Min, di mana unduh panduan akademik?",pedoman_akademik,pedoman_akademik_2,synthetic_template,train
+"Kak, pilihan beasiswa mahasiswa?",jenis_beasiswa,jenis_beasiswa_4,synthetic_template,validation
+"Tolong info, periode mid semester.",jadwal_uts,jadwal_uts_4,synthetic_template,validation
+"Mau tanya, portal akademik UIN?",akses_salam,akses_salam_4,synthetic_template,validation
+"Kak, kapan ujian tengah kuliah?",jadwal_uts,jadwal_uts_5,synthetic_template,test
+Saya ingin tahu: di mana cari repository skripsi.,akses_perpustakaan,akses_perpustakaan_4,synthetic_template,validation
+"Min, gimana buka kartu hasil studi?",cek_khs,cek_khs_3,synthetic_template,train
+ketentuan cuti akademik dong,syarat_cuti,syarat_cuti_3,synthetic_template,train
+"Mau tanya, minimal SKS lulus S1?",syarat_sks_lulus,syarat_sks_lulus_1,synthetic_template,train
+"Kak, jadwal pengisian nilai?",jadwal_nilai,jadwal_nilai_2,synthetic_template,train
+"Min, LMS UIN apa?",akses_lms,akses_lms_3,synthetic_template,train
+Saya ingin tahu: terakhir bayar UKT tanggal berapa.,jadwal_ukt,jadwal_ukt_5,synthetic_template,test
+Boleh tahu jadwal pengisian nilai?,jadwal_nilai,jadwal_nilai_2,synthetic_template,train
+"Mau tanya, periode orientasi mahasiswa baru?",jadwal_pbak,jadwal_pbak_4,synthetic_template,validation
+cara cari buku perpustakaan ya?,akses_perpustakaan,akses_perpustakaan_1,synthetic_template,train
+total SKS syarat kelulusan dong,syarat_sks_lulus,syarat_sks_lulus_3,synthetic_template,train
+"Kak, kuliah aktif tanggal berapa?",jadwal_kuliah,jadwal_kuliah_4,synthetic_template,validation
+gimana kontrak mata kuliah?,cara_krs,cara_krs_2,synthetic_template,train
+cara merawat kucing dong,out_of_scope,out_of_scope_4,synthetic_template,validation
+bagaimana cara mengisi KRS dong,cara_krs,cara_krs_1,synthetic_template,train
+sampai jumpa min,closing,closing_3,synthetic_template,train
+Mohon informasi: deadline uang kuliah.,jadwal_ukt,jadwal_ukt_2,synthetic_template,train
+Boleh tahu kapan semester pendek?,jadwal_semester_antara,jadwal_semester_antara_1,synthetic_template,train
+kapan UTS dong,jadwal_uts,jadwal_uts_1,synthetic_template,train
+Saya ingin tahu: periode pelaksanaan KKN.,jadwal_kkn,jadwal_kkn_3,synthetic_template,train
+Saya ingin tahu: batas waktu protes nilai.,banding_nilai,banding_nilai_2,synthetic_template,train
+tanggal pengurusan cuti dong,jadwal_cuti,jadwal_cuti_5,synthetic_template,test
+Saya ingin tahu: cara bayar UKT.,cara_bayar_ukt,cara_bayar_ukt_1,synthetic_template,train
+cara banding nilai?,banding_nilai,banding_nilai_1,synthetic_template,train
+Saya ingin tahu: resep nasi goreng.,out_of_scope,out_of_scope_1,synthetic_template,train
+portal katalog buku UIN dong,akses_perpustakaan,akses_perpustakaan_3,synthetic_template,train
+"Kak, kapan PBAK?",jadwal_pbak,jadwal_pbak_1,synthetic_template,train
+nilai salah bisa banding dong,banding_nilai,banding_nilai_3,synthetic_template,train
+"Mau tanya, apa syarat daftar kompre?",ujian_komprehensif,ujian_komprehensif_5,synthetic_template,test
+Boleh tahu surat cuti diajukan ke siapa?,pengajuan_cuti,pengajuan_cuti_3,synthetic_template,train
+"Mau tanya, gimana kontrak mata kuliah?",cara_krs,cara_krs_2,synthetic_template,train
+syarat ujian komprehensif dong,ujian_komprehensif,ujian_komprehensif_1,synthetic_template,train
+"Min, kapan dosen input nilai?",jadwal_nilai,jadwal_nilai_1,synthetic_template,train
+"Mau tanya, langkah awal registrasi KKN?",cara_kkn,cara_kkn_5,synthetic_template,test
+waktu kegiatan KKN?,jadwal_kkn,jadwal_kkn_5,synthetic_template,test
+Mohon informasi: di mana cari repository skripsi.,akses_perpustakaan,akses_perpustakaan_4,synthetic_template,validation
+"Min, gimana kontrak mata kuliah?",cara_krs,cara_krs_2,synthetic_template,train
+Boleh tahu langkah awal registrasi KKN?,cara_kkn,cara_kkn_5,synthetic_template,test
+portal akademik UIN?,akses_salam,akses_salam_4,synthetic_template,validation
+"Tolong info, semester pendek mulai tanggal berapa.",jadwal_semester_antara,jadwal_semester_antara_4,synthetic_template,validation
+"Kak, deadline pengajuan cuti semester?",jadwal_cuti,jadwal_cuti_4,synthetic_template,validation
+"Min, KKN mulai tanggal berapa?",jadwal_kkn,jadwal_kkn_4,synthetic_template,validation
+kapan KKN?,jadwal_kkn,jadwal_kkn_1,synthetic_template,train
+periode belajar semester?,jadwal_kuliah,jadwal_kuliah_3,synthetic_template,train
+portal akademik UIN ya?,akses_salam,akses_salam_4,synthetic_template,validation
+"Min, deadline dosen memasukkan nilai?",jadwal_nilai,jadwal_nilai_4,synthetic_template,validation
+Saya ingin tahu: link SALAM apa.,akses_salam,akses_salam_1,synthetic_template,train
+Saya ingin tahu: batas jumlah SKS semester.,batas_sks,batas_sks_2,synthetic_template,train
+Mohon informasi: link SALAM apa.,akses_salam,akses_salam_1,synthetic_template,train
+hai admin,greeting,greeting_2,synthetic_template,train
+"Kak, akses digilib kampus?",akses_perpustakaan,akses_perpustakaan_2,synthetic_template,train
+berapa kredit untuk lulus sarjana?,syarat_sks_lulus,syarat_sks_lulus_2,synthetic_template,train
+pedoman akademik FST ada di mana dong,pedoman_akademik,pedoman_akademik_4,synthetic_template,validation
+"Kak, kapan pengajuan cuti dibuka?",jadwal_cuti,jadwal_cuti_1,synthetic_template,train
+"Tolong info, akses digilib kampus.",akses_perpustakaan,akses_perpustakaan_2,synthetic_template,train
+Boleh tahu kuliah aktif tanggal berapa?,jadwal_kuliah,jadwal_kuliah_4,synthetic_template,validation
+Boleh tahu platform e learning kampus?,akses_lms,akses_lms_2,synthetic_template,train
+"Mau tanya, gimana buka kartu hasil studi?",cek_khs,cek_khs_3,synthetic_template,train
+"Tolong info, jadwal ujian akhir semester.",jadwal_uas,jadwal_uas_2,synthetic_template,train
+"Mau tanya, limit kredit kuliah?",batas_sks,batas_sks_4,synthetic_template,validation
+dadah,closing,closing_4,synthetic_template,validation
+Saya ingin tahu: akses digilib kampus.,akses_perpustakaan,akses_perpustakaan_2,synthetic_template,train
+Saya ingin tahu: bagaimana cara mengisi KRS.,cara_krs,cara_krs_1,synthetic_template,train
+Mohon informasi: gimana pembayaran uang kuliah.,cara_bayar_ukt,cara_bayar_ukt_2,synthetic_template,train
+prosedur permohonan cuti dong,pengajuan_cuti,pengajuan_cuti_2,synthetic_template,train
+"Tolong info, jadwal kuliah semester antara.",jadwal_semester_antara,jadwal_semester_antara_2,synthetic_template,train
+Mohon informasi: jadwal KRS semester ini.,jadwal_krs,jadwal_krs_5,synthetic_template,test
+jadwal kuliah semester antara ya?,jadwal_semester_antara,jadwal_semester_antara_2,synthetic_template,train
+kapan kontrak matkul dong,jadwal_krs,jadwal_krs_2,synthetic_template,train
+"Mau tanya, portal pembelajaran daring?",akses_lms,akses_lms_5,synthetic_template,test
+Boleh tahu siapa yang boleh cuti?,syarat_cuti,syarat_cuti_4,synthetic_template,validation
+pilihan beasiswa mahasiswa ya?,jenis_beasiswa,jenis_beasiswa_4,synthetic_template,validation
+Mohon informasi: kapan UTS.,jadwal_uts,jadwal_uts_1,synthetic_template,train
+"Tolong info, perhitungan IPK dari nilai dan SKS.",hitung_ipk,hitung_ipk_4,synthetic_template,validation
+Saya ingin tahu: kuliah aktif tanggal berapa.,jadwal_kuliah,jadwal_kuliah_4,synthetic_template,validation
+"Min, terakhir bayar UKT tanggal berapa?",jadwal_ukt,jadwal_ukt_5,synthetic_template,test
+ketentuan ujian kompre dong,ujian_komprehensif,ujian_komprehensif_3,synthetic_template,train
+"Min, pilihan beasiswa mahasiswa?",jenis_beasiswa,jenis_beasiswa_4,synthetic_template,validation
+Boleh tahu akses koleksi digital perpustakaan?,akses_perpustakaan,akses_perpustakaan_5,synthetic_template,test
+gimana pembayaran uang kuliah dong,cara_bayar_ukt,cara_bayar_ukt_2,synthetic_template,train
+"Min, jenis bantuan pendidikan kampus?",jenis_beasiswa,jenis_beasiswa_2,synthetic_template,train
+"Kak, LMS UIN apa?",akses_lms,akses_lms_3,synthetic_template,train
+"Mau tanya, portal pendaftaran KIP?",kip_kuliah,kip_kuliah_5,synthetic_template,test
+Boleh tahu akses akun KKN?,cara_kkn,cara_kkn_4,synthetic_template,validation
+periode belajar semester dong,jadwal_kuliah,jadwal_kuliah_3,synthetic_template,train
+"Kak, kapan masa perkuliahan berakhir?",jadwal_kuliah,jadwal_kuliah_5,synthetic_template,test
+"Min, minimal SKS untuk cuti?",syarat_cuti,syarat_cuti_2,synthetic_template,train
+"Tolong info, LMS UIN apa.",akses_lms,akses_lms_3,synthetic_template,train
+"Mau tanya, boleh kontrak berapa SKS?",batas_sks,batas_sks_3,synthetic_template,train
+boleh kontrak berapa SKS dong,batas_sks,batas_sks_3,synthetic_template,train
+Boleh tahu waktu perkuliahan semester antara?,jadwal_semester_antara,jadwal_semester_antara_5,synthetic_template,test
+portal pendaftaran kuliah kerja nyata dong,cara_kkn,cara_kkn_3,synthetic_template,train
+Mohon informasi: metode pembayaran biaya semester.,cara_bayar_ukt,cara_bayar_ukt_4,synthetic_template,validation
+"Kak, kapan KKN?",jadwal_kkn,jadwal_kkn_1,synthetic_template,train
+cara akses eknows ya?,akses_lms,akses_lms_1,synthetic_template,train
+Saya ingin tahu: berapa lama boleh cuti.,syarat_cuti,syarat_cuti_5,synthetic_template,test
+Saya ingin tahu: bayar UKT lewat apa.,cara_bayar_ukt,cara_bayar_ukt_3,synthetic_template,train
+jadwal pengenalan kampus?,jadwal_pbak,jadwal_pbak_2,synthetic_template,train
+Saya ingin tahu: gimana mengajukan keberatan nilai.,banding_nilai,banding_nilai_4,synthetic_template,validation
+"Kak, periode pengisian KRS tanggal berapa?",jadwal_krs,jadwal_krs_3,synthetic_template,train
+halo min,greeting,greeting_1,synthetic_template,train
+harga motor bekas ya?,out_of_scope,out_of_scope_3,synthetic_template,train
+sampai jumpa ya,closing,closing_3,synthetic_template,train
+Boleh tahu kapan UAS?,jadwal_uas,jadwal_uas_1,synthetic_template,train
+macam program beasiswa dong,jenis_beasiswa,jenis_beasiswa_5,synthetic_template,test
+"Mau tanya, lihat hasil studi lewat apa?",cek_khs,cek_khs_5,synthetic_template,test
+jadwal KRS semester ini?,jadwal_krs,jadwal_krs_5,synthetic_template,test
+di mana materi kuliah online dong,akses_lms,akses_lms_4,synthetic_template,validation
+lihat hasil studi lewat apa dong,cek_khs,cek_khs_5,synthetic_template,test
+selamat pagi min,greeting,greeting_4,synthetic_template,validation
+"Mau tanya, batas jumlah SKS semester?",batas_sks,batas_sks_2,synthetic_template,train
+"Min, akses akun KKN?",cara_kkn,cara_kkn_4,synthetic_template,validation
+"Mau tanya, di mana cek nilai semester?",cek_khs,cek_khs_2,synthetic_template,train
+berapa lama boleh cuti ya?,syarat_cuti,syarat_cuti_5,synthetic_template,test
+Saya ingin tahu: gimana menghitung IPK.,hitung_ipk,hitung_ipk_3,synthetic_template,train
+"Min, jadwal pembayaran UKT?",jadwal_ukt,jadwal_ukt_3,synthetic_template,train
+assalamualaikum ya,greeting,greeting_3,synthetic_template,train
+"Kak, di mana buka SALAM?",akses_salam,akses_salam_3,synthetic_template,train
+jadwal awal perkuliahan ya?,jadwal_kuliah,jadwal_kuliah_2,synthetic_template,train
+periode pelaksanaan KKN dong,jadwal_kkn,jadwal_kkn_3,synthetic_template,train
+siapa yang boleh cuti?,syarat_cuti,syarat_cuti_4,synthetic_template,validation
+cara banding nilai dong,banding_nilai,banding_nilai_1,synthetic_template,train
+"Mau tanya, PBAK tanggal berapa?",jadwal_pbak,jadwal_pbak_3,synthetic_template,train
+"Mau tanya, UAS mulai tanggal berapa?",jadwal_uas,jadwal_uas_3,synthetic_template,train
+Boleh tahu berapa lama boleh cuti?,syarat_cuti,syarat_cuti_5,synthetic_template,test
+cara akses buku aturan kuliah dong,pedoman_akademik,pedoman_akademik_3,synthetic_template,train
+"Tolong info, cara daftar KIP.",kip_kuliah,kip_kuliah_2,synthetic_template,train
+Boleh tahu kapan pengajuan cuti dibuka?,jadwal_cuti,jadwal_cuti_1,synthetic_template,train
+"Mau tanya, kapan UTS?",jadwal_uts,jadwal_uts_1,synthetic_template,train
+"Mau tanya, jadwal cuti semester?",jadwal_cuti,jadwal_cuti_2,synthetic_template,train
+Saya ingin tahu: periode mid semester.,jadwal_uts,jadwal_uts_4,synthetic_template,validation
+"Mau tanya, di mana input KRS?",cara_krs,cara_krs_3,synthetic_template,train
+"Kak, link SALAM apa?",akses_salam,akses_salam_1,synthetic_template,train
+"Min, pedoman akademik FST ada di mana?",pedoman_akademik,pedoman_akademik_4,synthetic_template,validation
+Mohon informasi: kapan final exam kampus.,jadwal_uas,jadwal_uas_5,synthetic_template,test
+"Min, periode mid semester?",jadwal_uts,jadwal_uts_4,synthetic_template,validation
+"Tolong info, batas waktu kontrak KRS.",jadwal_krs,jadwal_krs_4,synthetic_template,validation
+kapan final exam kampus dong,jadwal_uas,jadwal_uas_5,synthetic_template,test
+langkah awal registrasi KKN dong,cara_kkn,cara_kkn_5,synthetic_template,test
+Mohon informasi: siapa yang boleh cuti.,syarat_cuti,syarat_cuti_4,synthetic_template,validation
+"Tolong info, ketentuan ujian kompre.",ujian_komprehensif,ujian_komprehensif_3,synthetic_template,train
+"Mau tanya, kapan isi KRS?",jadwal_krs,jadwal_krs_1,synthetic_template,train
+ketentuan cuti akademik ya?,syarat_cuti,syarat_cuti_3,synthetic_template,train
+Boleh tahu di mana input KRS?,cara_krs,cara_krs_3,synthetic_template,train
+Mohon informasi: minimal SKS untuk cuti.,syarat_cuti,syarat_cuti_2,synthetic_template,train
+"Min, bayar UKT lewat apa?",cara_bayar_ukt,cara_bayar_ukt_3,synthetic_template,train
+"Tolong info, persyaratan ikut komprehensif.",ujian_komprehensif,ujian_komprehensif_4,synthetic_template,validation
+gimana pembayaran uang kuliah?,cara_bayar_ukt,cara_bayar_ukt_2,synthetic_template,train
+URL sistem akademik ya?,akses_salam,akses_salam_5,synthetic_template,test
+Mohon informasi: jadwal pengenalan kampus.,jadwal_pbak,jadwal_pbak_2,synthetic_template,train
+"Min, kapan KKN?",jadwal_kkn,jadwal_kkn_1,synthetic_template,train
+terima kasih 😊,closing,closing_1,synthetic_template,train
+"Kak, kapan bayar UKT?",jadwal_ukt,jadwal_ukt_1,synthetic_template,train
+Mohon informasi: cara merawat kucing.,out_of_scope,out_of_scope_4,synthetic_template,validation
+"Mau tanya, jadwal awal perkuliahan?",jadwal_kuliah,jadwal_kuliah_2,synthetic_template,train
+Saya ingin tahu: cara akses KHS online.,cek_khs,cek_khs_4,synthetic_template,validation
+kapan mulai kuliah ya?,jadwal_kuliah,jadwal_kuliah_1,synthetic_template,train
+di mana buka SALAM?,akses_salam,akses_salam_3,synthetic_template,train
+"Tolong info, ada beasiswa apa saja.",jenis_beasiswa,jenis_beasiswa_1,synthetic_template,train
+Boleh tahu cara daftar KKN?,cara_kkn,cara_kkn_1,synthetic_template,train
+Mohon informasi: limit kredit kuliah.,batas_sks,batas_sks_4,synthetic_template,validation
+"Kak, periode mid semester?",jadwal_uts,jadwal_uts_4,synthetic_template,validation
+Boleh tahu gimana buka kartu hasil studi?,cek_khs,cek_khs_3,synthetic_template,train
+akses digilib kampus ya?,akses_perpustakaan,akses_perpustakaan_2,synthetic_template,train
+"Kak, jadwal pembayaran UKT?",jadwal_ukt,jadwal_ukt_3,synthetic_template,train
+kapan UAS ya?,jadwal_uas,jadwal_uas_1,synthetic_template,train
+Saya ingin tahu: pedoman akademik FST ada di mana.,pedoman_akademik,pedoman_akademik_4,synthetic_template,validation
+Mohon informasi: platform e learning kampus.,akses_lms,akses_lms_2,synthetic_template,train
+Boleh tahu ketentuan cuti akademik?,syarat_cuti,syarat_cuti_3,synthetic_template,train
+"Mau tanya, cara bayar UKT?",cara_bayar_ukt,cara_bayar_ukt_1,synthetic_template,train
+Mohon informasi: cara bayar UKT.,cara_bayar_ukt,cara_bayar_ukt_1,synthetic_template,train
+Saya ingin tahu: harga motor bekas.,out_of_scope,out_of_scope_3,synthetic_template,train
+berapa lama boleh cuti?,syarat_cuti,syarat_cuti_5,synthetic_template,test
+Mohon informasi: di mana input KRS.,cara_krs,cara_krs_3,synthetic_template,train
+"Tolong info, maksimal ambil SKS berapa.",batas_sks,batas_sks_1,synthetic_template,train
+di mana cek nilai semester?,cek_khs,cek_khs_2,synthetic_template,train
+Boleh tahu gimana kontrak mata kuliah?,cara_krs,cara_krs_2,synthetic_template,train
+"Kak, apa syarat daftar kompre?",ujian_komprehensif,ujian_komprehensif_5,synthetic_template,test
+Saya ingin tahu: perhitungan IPK dari nilai dan SKS.,hitung_ipk,hitung_ipk_4,synthetic_template,validation
+portal pendaftaran KIP dong,kip_kuliah,kip_kuliah_5,synthetic_template,test
+"Mau tanya, bagaimana cara mengisi KRS?",cara_krs,cara_krs_1,synthetic_template,train
+metode pembayaran biaya semester dong,cara_bayar_ukt,cara_bayar_ukt_4,synthetic_template,validation
+"Min, deadline pengajuan cuti semester?",jadwal_cuti,jadwal_cuti_4,synthetic_template,validation
+Boleh tahu semester pendek mulai tanggal berapa?,jadwal_semester_antara,jadwal_semester_antara_4,synthetic_template,validation
+"Min, jadwal kuliah semester antara?",jadwal_semester_antara,jadwal_semester_antara_2,synthetic_template,train
+perhitungan IPK dari nilai dan SKS?,hitung_ipk,hitung_ipk_4,synthetic_template,validation
+"Kak, kapan final exam kampus?",jadwal_uas,jadwal_uas_5,synthetic_template,test
+"Min, siapa yang boleh cuti?",syarat_cuti,syarat_cuti_4,synthetic_template,validation
+daftar beasiswa UIN dong,jenis_beasiswa,jenis_beasiswa_3,synthetic_template,train
+Mohon informasi: kapan bayar UKT.,jadwal_ukt,jadwal_ukt_1,synthetic_template,train
+"Tolong info, link buku pedoman akademik.",pedoman_akademik,pedoman_akademik_1,synthetic_template,train
+Saya ingin tahu: tanggal pengurusan cuti.,jadwal_cuti,jadwal_cuti_5,synthetic_template,test
+Saya ingin tahu: kapan final exam kampus.,jadwal_uas,jadwal_uas_5,synthetic_template,test
+Saya ingin tahu: kapan pengajuan cuti dibuka.,jadwal_cuti,jadwal_cuti_1,synthetic_template,train
+Mohon informasi: bagaimana cara mengisi KRS.,cara_krs,cara_krs_1,synthetic_template,train
+Boleh tahu jadwal KRS semester ini?,jadwal_krs,jadwal_krs_5,synthetic_template,test
+periode ujian akhir?,jadwal_uas,jadwal_uas_4,synthetic_template,validation
+terima kasih admin,closing,closing_1,synthetic_template,train
+apa syarat daftar kompre ya?,ujian_komprehensif,ujian_komprehensif_5,synthetic_template,test
+Saya ingin tahu: PBAK tanggal berapa.,jadwal_pbak,jadwal_pbak_3,synthetic_template,train
+Saya ingin tahu: kapan mulai kuliah.,jadwal_kuliah,jadwal_kuliah_1,synthetic_template,train
+"Tolong info, metode pembayaran biaya semester.",cara_bayar_ukt,cara_bayar_ukt_4,synthetic_template,validation
+Saya ingin tahu: jadwal pengisian nilai.,jadwal_nilai,jadwal_nilai_2,synthetic_template,train
+"Mau tanya, periode mid semester?",jadwal_uts,jadwal_uts_4,synthetic_template,validation
+Boleh tahu cara banding nilai?,banding_nilai,banding_nilai_1,synthetic_template,train
+Boleh tahu kapan PBAK?,jadwal_pbak,jadwal_pbak_1,synthetic_template,train
+assalamualaikum admin,greeting,greeting_3,synthetic_template,train
+Saya ingin tahu: periode ujian akhir.,jadwal_uas,jadwal_uas_4,synthetic_template,validation
+Mohon informasi: semester pendek mulai tanggal berapa.,jadwal_semester_antara,jadwal_semester_antara_4,synthetic_template,validation
+"Min, limit kredit kuliah?",batas_sks,batas_sks_4,synthetic_template,validation
+"Tolong info, cara mengajukan cuti.",pengajuan_cuti,pengajuan_cuti_1,synthetic_template,train
+link SALAM apa?,akses_salam,akses_salam_1,synthetic_template,train
+"Mau tanya, link SALAM apa?",akses_salam,akses_salam_1,synthetic_template,train
+"Kak, di mana cari repository skripsi?",akses_perpustakaan,akses_perpustakaan_4,synthetic_template,validation
+Boleh tahu prosedur transfer UKT?,cara_bayar_ukt,cara_bayar_ukt_5,synthetic_template,test
+"Tolong info, nilai salah bisa banding.",banding_nilai,banding_nilai_3,synthetic_template,train
+permisi semuanya,greeting,greeting_5,synthetic_template,test
+"Mau tanya, jadwal pembayaran UKT?",jadwal_ukt,jadwal_ukt_3,synthetic_template,train
+ketentuan sanggah nilai dong,banding_nilai,banding_nilai_5,synthetic_template,test
+"Min, prosedur transfer UKT?",cara_bayar_ukt,cara_bayar_ukt_5,synthetic_template,test
+oke cukup,closing,closing_5,synthetic_template,test
+Mohon informasi: cara banding nilai.,banding_nilai,banding_nilai_1,synthetic_template,train
+semester pendek mulai tanggal berapa ya?,jadwal_semester_antara,jadwal_semester_antara_4,synthetic_template,validation
+Mohon informasi: waktu perkuliahan semester antara.,jadwal_semester_antara,jadwal_semester_antara_5,synthetic_template,test
+"Min, UAS mulai tanggal berapa?",jadwal_uas,jadwal_uas_3,synthetic_template,train
+rumus indeks prestasi kumulatif ya?,hitung_ipk,hitung_ipk_2,synthetic_template,train
+"Min, platform e learning kampus?",akses_lms,akses_lms_2,synthetic_template,train
+"Kak, portal pendaftaran kuliah kerja nyata?",cara_kkn,cara_kkn_3,synthetic_template,train
+Boleh tahu rekomendasi film horor?,out_of_scope,out_of_scope_5,synthetic_template,test
+"Tolong info, URL sistem akademik.",akses_salam,akses_salam_5,synthetic_template,test
+"Mau tanya, kapan dosen input nilai?",jadwal_nilai,jadwal_nilai_1,synthetic_template,train
+Boleh tahu di mana buka SALAM?,akses_salam,akses_salam_3,synthetic_template,train
+"Kak, nilai salah bisa banding?",banding_nilai,banding_nilai_3,synthetic_template,train
+LMS UIN apa ya?,akses_lms,akses_lms_3,synthetic_template,train
+Saya ingin tahu: URL sistem akademik.,akses_salam,akses_salam_5,synthetic_template,test
+Mohon informasi: berapa lama boleh cuti.,syarat_cuti,syarat_cuti_5,synthetic_template,test
+Mohon informasi: harga motor bekas.,out_of_scope,out_of_scope_3,synthetic_template,train
+oke cukup!,closing,closing_5,synthetic_template,test
+KKN mulai tanggal berapa?,jadwal_kkn,jadwal_kkn_4,synthetic_template,validation
+Boleh tahu UTS mulai tanggal berapa?,jadwal_uts,jadwal_uts_3,synthetic_template,train
+"Kak, kapan mulai kuliah?",jadwal_kuliah,jadwal_kuliah_1,synthetic_template,train
+hai min,greeting,greeting_2,synthetic_template,train
+"Min, kapan kontrak matkul?",jadwal_krs,jadwal_krs_2,synthetic_template,train
+cara hitung IPK dong,hitung_ipk,hitung_ipk_1,synthetic_template,train
+"Mau tanya, maksimal ambil SKS berapa?",batas_sks,batas_sks_1,synthetic_template,train
+"Kak, jadwal cuti semester?",jadwal_cuti,jadwal_cuti_2,synthetic_template,train
+PBAK tanggal berapa?,jadwal_pbak,jadwal_pbak_3,synthetic_template,train
+Boleh tahu kapan ujian tengah kuliah?,jadwal_uts,jadwal_uts_5,synthetic_template,test
+minimal SKS untuk cuti dong,syarat_cuti,syarat_cuti_2,synthetic_template,train
+"Kak, syarat ujian komprehensif?",ujian_komprehensif,ujian_komprehensif_1,synthetic_template,train
+Saya ingin tahu: nilai salah bisa banding.,banding_nilai,banding_nilai_3,synthetic_template,train
+kapan ospek kampus?,jadwal_pbak,jadwal_pbak_5,synthetic_template,test
+"Min, cara ambil matkul di SALAM?",cara_krs,cara_krs_4,synthetic_template,validation
+Mohon informasi: prosedur transfer UKT.,cara_bayar_ukt,cara_bayar_ukt_5,synthetic_template,test
+Saya ingin tahu: boleh kontrak berapa SKS.,batas_sks,batas_sks_3,synthetic_template,train
+kapan kontrak matkul?,jadwal_krs,jadwal_krs_2,synthetic_template,train
+sampai jumpa admin,closing,closing_3,synthetic_template,train
+"Mau tanya, periode ujian akhir?",jadwal_uas,jadwal_uas_4,synthetic_template,validation
+prosedur permohonan cuti?,pengajuan_cuti,pengajuan_cuti_2,synthetic_template,train
+Boleh tahu periode ujian akhir?,jadwal_uas,jadwal_uas_4,synthetic_template,validation
+kapan masa perkuliahan berakhir dong,jadwal_kuliah,jadwal_kuliah_5,synthetic_template,test
+jadwal ujian akhir semester ya?,jadwal_uas,jadwal_uas_2,synthetic_template,train
+"Tolong info, jadwal pengisian nilai.",jadwal_nilai,jadwal_nilai_2,synthetic_template,train
+"Min, semester pendek mulai tanggal berapa?",jadwal_semester_antara,jadwal_semester_antara_4,synthetic_template,validation
+"Mau tanya, kapan PBAK?",jadwal_pbak,jadwal_pbak_1,synthetic_template,train
+Saya ingin tahu: dokumen peraturan akademik.,pedoman_akademik,pedoman_akademik_5,synthetic_template,test
+"Kak, akses koleksi digital perpustakaan?",akses_perpustakaan,akses_perpustakaan_5,synthetic_template,test
+"Min, link buku pedoman akademik?",pedoman_akademik,pedoman_akademik_1,synthetic_template,train
+"Kak, di mana materi kuliah online?",akses_lms,akses_lms_4,synthetic_template,validation
+minimal SKS untuk menyelesaikan S1?,syarat_sks_lulus,syarat_sks_lulus_5,synthetic_template,test
+"Mau tanya, kapan KKN?",jadwal_kkn,jadwal_kkn_1,synthetic_template,train
+Saya ingin tahu: kapan PBAK.,jadwal_pbak,jadwal_pbak_1,synthetic_template,train
+surat cuti diajukan ke siapa ya?,pengajuan_cuti,pengajuan_cuti_3,synthetic_template,train
+selamat pagi kak,greeting,greeting_4,synthetic_template,validation
+sampai jumpa nih,closing,closing_3,synthetic_template,train
+Mohon informasi: link buku pedoman akademik.,pedoman_akademik,pedoman_akademik_1,synthetic_template,train
+"Kak, rumus indeks prestasi kumulatif?",hitung_ipk,hitung_ipk_2,synthetic_template,train
+selamat pagi ya,greeting,greeting_4,synthetic_template,validation
+resep nasi goreng?,out_of_scope,out_of_scope_1,synthetic_template,train
+"Kak, kapan UAS?",jadwal_uas,jadwal_uas_1,synthetic_template,train
+Mohon informasi: batas waktu protes nilai.,banding_nilai,banding_nilai_2,synthetic_template,train
+UAS mulai tanggal berapa ya?,jadwal_uas,jadwal_uas_3,synthetic_template,train
+Saya ingin tahu: macam program beasiswa.,jenis_beasiswa,jenis_beasiswa_5,synthetic_template,test
+pedoman akademik FST ada di mana ya?,pedoman_akademik,pedoman_akademik_4,synthetic_template,validation
+"Kak, cara daftar KKN?",cara_kkn,cara_kkn_1,synthetic_template,train
+Mohon informasi: cara kalkulasi IPK.,hitung_ipk,hitung_ipk_5,synthetic_template,test
+waktu kegiatan KKN dong,jadwal_kkn,jadwal_kkn_5,synthetic_template,test
+selamat pagi deh,greeting,greeting_4,synthetic_template,validation
+Boleh tahu UAS mulai tanggal berapa?,jadwal_uas,jadwal_uas_3,synthetic_template,train
+Boleh tahu jadwal cuti semester?,jadwal_cuti,jadwal_cuti_2,synthetic_template,train
+"Min, cara cari buku perpustakaan?",akses_perpustakaan,akses_perpustakaan_1,synthetic_template,train
+"Kak, URL sistem akademik?",akses_salam,akses_salam_5,synthetic_template,test
+periode orientasi mahasiswa baru ya?,jadwal_pbak,jadwal_pbak_4,synthetic_template,validation
+"Tolong info, kapan KKN.",jadwal_kkn,jadwal_kkn_1,synthetic_template,train
+gimana menghitung IPK?,hitung_ipk,hitung_ipk_3,synthetic_template,train
+kapan pengajuan cuti dibuka?,jadwal_cuti,jadwal_cuti_1,synthetic_template,train
+periode unggah nilai semester?,jadwal_nilai,jadwal_nilai_3,synthetic_template,train
+"Tolong info, lihat hasil studi lewat apa.",cek_khs,cek_khs_5,synthetic_template,test
+kapan bayar UKT dong,jadwal_ukt,jadwal_ukt_1,synthetic_template,train
+makasih banyak kak,closing,closing_2,synthetic_template,train
+jumlah SKS tamat kuliah dong,syarat_sks_lulus,syarat_sks_lulus_4,synthetic_template,validation
+"Mau tanya, kapan kontrak matkul?",jadwal_krs,jadwal_krs_2,synthetic_template,train
+Saya ingin tahu: kapan masa perkuliahan berakhir.,jadwal_kuliah,jadwal_kuliah_5,synthetic_template,test
+"Tolong info, periode SP kampus.",jadwal_semester_antara,jadwal_semester_antara_3,synthetic_template,train
+batas jumlah SKS semester dong,batas_sks,batas_sks_2,synthetic_template,train
+"Mau tanya, gimana login aplikasi KKN?",cara_kkn,cara_kkn_2,synthetic_template,train
+Saya ingin tahu: periode unggah nilai semester.,jadwal_nilai,jadwal_nilai_3,synthetic_template,train
+"Min, periode pendaftaran cuti?",jadwal_cuti,jadwal_cuti_3,synthetic_template,train
+minimal SKS lulus S1 dong,syarat_sks_lulus,syarat_sks_lulus_1,synthetic_template,train
+Mohon informasi: berapa SKS paling banyak.,batas_sks,batas_sks_5,synthetic_template,test
+Mohon informasi: kapan dosen input nilai.,jadwal_nilai,jadwal_nilai_1,synthetic_template,train
+"Mau tanya, jadwal KRS semester ini?",jadwal_krs,jadwal_krs_5,synthetic_template,test
+Saya ingin tahu: ketentuan cuti akademik.,syarat_cuti,syarat_cuti_3,synthetic_template,train
+"Tolong info, jadwal pembayaran UKT.",jadwal_ukt,jadwal_ukt_3,synthetic_template,train
+"Min, kapan boleh ikut kompre?",ujian_komprehensif,ujian_komprehensif_2,synthetic_template,train
+ada beasiswa apa saja?,jenis_beasiswa,jenis_beasiswa_1,synthetic_template,train
+LMS UIN apa?,akses_lms,akses_lms_3,synthetic_template,train
+Saya ingin tahu: link buku pedoman akademik.,pedoman_akademik,pedoman_akademik_1,synthetic_template,train
+nilai salah bisa banding ya?,banding_nilai,banding_nilai_3,synthetic_template,train
+kapan ujian tengah kuliah dong,jadwal_uts,jadwal_uts_5,synthetic_template,test
+"Kak, jumlah SKS tamat kuliah?",syarat_sks_lulus,syarat_sks_lulus_4,synthetic_template,validation
+"Kak, cara cari buku perpustakaan?",akses_perpustakaan,akses_perpustakaan_1,synthetic_template,train
+Saya ingin tahu: berapa kredit untuk lulus sarjana.,syarat_sks_lulus,syarat_sks_lulus_2,synthetic_template,train
+"Min, di mana input KRS?",cara_krs,cara_krs_3,synthetic_template,train
+assalamualaikum semuanya,greeting,greeting_3,synthetic_template,train
+halo kak,greeting,greeting_1,synthetic_template,train
+Boleh tahu cara lihat KHS?,cek_khs,cek_khs_1,synthetic_template,train
+deadline dosen memasukkan nilai ya?,jadwal_nilai,jadwal_nilai_4,synthetic_template,validation
+"Tolong info, tanggal pengurusan cuti.",jadwal_cuti,jadwal_cuti_5,synthetic_template,test
+"Min, cara daftar KKN?",cara_kkn,cara_kkn_1,synthetic_template,train
+Saya ingin tahu: jadwal awal perkuliahan.,jadwal_kuliah,jadwal_kuliah_2,synthetic_template,train
+Boleh tahu periode pengisian KRS tanggal berapa?,jadwal_krs,jadwal_krs_3,synthetic_template,train
+dadah ya,closing,closing_4,synthetic_template,validation
+kapan PBAK?,jadwal_pbak,jadwal_pbak_1,synthetic_template,train
+"Tolong info, periode orientasi mahasiswa baru.",jadwal_pbak,jadwal_pbak_4,synthetic_template,validation
+Saya ingin tahu: ketentuan ujian kompre.,ujian_komprehensif,ujian_komprehensif_3,synthetic_template,train
+syarat beasiswa KIP ya?,kip_kuliah,kip_kuliah_3,synthetic_template,train
+di mana unduh panduan akademik?,pedoman_akademik,pedoman_akademik_2,synthetic_template,train
+Saya ingin tahu: cara akses eknows.,akses_lms,akses_lms_1,synthetic_template,train
+surat cuti diajukan ke siapa?,pengajuan_cuti,pengajuan_cuti_3,synthetic_template,train
+"Kak, bayar UKT lewat apa?",cara_bayar_ukt,cara_bayar_ukt_3,synthetic_template,train
+"Min, periode unggah nilai semester?",jadwal_nilai,jadwal_nilai_3,synthetic_template,train
+"Min, kapan semester pendek?",jadwal_semester_antara,jadwal_semester_antara_1,synthetic_template,train
+portal katalog buku UIN ya?,akses_perpustakaan,akses_perpustakaan_3,synthetic_template,train
+Boleh tahu cara akses eknows?,akses_lms,akses_lms_1,synthetic_template,train
+Mohon informasi: minimal SKS untuk menyelesaikan S1.,syarat_sks_lulus,syarat_sks_lulus_5,synthetic_template,test
+"Tolong info, waktu perkuliahan semester antara.",jadwal_semester_antara,jadwal_semester_antara_5,synthetic_template,test
+apa syarat daftar kompre dong,ujian_komprehensif,ujian_komprehensif_5,synthetic_template,test
+Mohon informasi: deadline pengajuan cuti semester.,jadwal_cuti,jadwal_cuti_4,synthetic_template,validation
+Boleh tahu nilai salah bisa banding?,banding_nilai,banding_nilai_3,synthetic_template,train
+Saya ingin tahu: jadwal pembayaran UKT.,jadwal_ukt,jadwal_ukt_3,synthetic_template,train
+langkah awal registrasi KKN ya?,cara_kkn,cara_kkn_5,synthetic_template,test
+assalamualaikum nih,greeting,greeting_3,synthetic_template,train
+Boleh tahu gimana daftar cuti akademik?,pengajuan_cuti,pengajuan_cuti_4,synthetic_template,validation
+"Mau tanya, harga motor bekas?",out_of_scope,out_of_scope_3,synthetic_template,train
+kapan boleh ikut kompre?,ujian_komprehensif,ujian_komprehensif_2,synthetic_template,train
+"Tolong info, link SALAM apa.",akses_salam,akses_salam_1,synthetic_template,train
+"Kak, batas waktu kontrak KRS?",jadwal_krs,jadwal_krs_4,synthetic_template,validation
+"Mau tanya, syarat beasiswa KIP?",kip_kuliah,kip_kuliah_3,synthetic_template,train
+"Kak, jadwal KRS semester ini?",jadwal_krs,jadwal_krs_5,synthetic_template,test
+"Min, jadwal cuti semester?",jadwal_cuti,jadwal_cuti_2,synthetic_template,train
+di mana input KRS?,cara_krs,cara_krs_3,synthetic_template,train
+Mohon informasi: jadwal cuti semester.,jadwal_cuti,jadwal_cuti_2,synthetic_template,train
+"Kak, batas waktu protes nilai?",banding_nilai,banding_nilai_2,synthetic_template,train
+kapan dosen input nilai dong,jadwal_nilai,jadwal_nilai_1,synthetic_template,train
+"Tolong info, bagaimana cara mengisi KRS.",cara_krs,cara_krs_1,synthetic_template,train
+terima kasih nih,closing,closing_1,synthetic_template,train
+"Min, cara daftar KIP?",kip_kuliah,kip_kuliah_2,synthetic_template,train
+Boleh tahu ketentuan sanggah nilai?,banding_nilai,banding_nilai_5,synthetic_template,test
+Mohon informasi: persyaratan ikut komprehensif.,ujian_komprehensif,ujian_komprehensif_4,synthetic_template,validation
+"Tolong info, cara ambil matkul di SALAM.",cara_krs,cara_krs_4,synthetic_template,validation
+kapan UAS dong,jadwal_uas,jadwal_uas_1,synthetic_template,train
+"Kak, gimana mengajukan keberatan nilai?",banding_nilai,banding_nilai_4,synthetic_template,validation
+syarat beasiswa KIP?,kip_kuliah,kip_kuliah_3,synthetic_template,train
+periode ujian akhir ya?,jadwal_uas,jadwal_uas_4,synthetic_template,validation
+Saya ingin tahu: kapan KKN.,jadwal_kkn,jadwal_kkn_1,synthetic_template,train
+Saya ingin tahu: syarat beasiswa KIP.,kip_kuliah,kip_kuliah_3,synthetic_template,train
+Mohon informasi: kapan masa perkuliahan berakhir.,jadwal_kuliah,jadwal_kuliah_5,synthetic_template,test
+makasih banyak,closing,closing_2,synthetic_template,train
+Mohon informasi: rumus indeks prestasi kumulatif.,hitung_ipk,hitung_ipk_2,synthetic_template,train
+Boleh tahu jadwal ujian tengah semester?,jadwal_uts,jadwal_uts_2,synthetic_template,train
+Mohon informasi: kuliah aktif tanggal berapa.,jadwal_kuliah,jadwal_kuliah_4,synthetic_template,validation
+Saya ingin tahu: prediksi skor bola.,out_of_scope,out_of_scope_2,synthetic_template,train
+Boleh tahu jadwal ujian akhir semester?,jadwal_uas,jadwal_uas_2,synthetic_template,train
+dadah deh,closing,closing_4,synthetic_template,validation
+hai deh,greeting,greeting_2,synthetic_template,train
+"Mau tanya, gimana menghitung IPK?",hitung_ipk,hitung_ipk_3,synthetic_template,train
+Mohon informasi: PBAK tanggal berapa.,jadwal_pbak,jadwal_pbak_3,synthetic_template,train
+"Min, jadwal pengenalan kampus?",jadwal_pbak,jadwal_pbak_2,synthetic_template,train
+kapan pengajuan cuti dibuka dong,jadwal_cuti,jadwal_cuti_1,synthetic_template,train
+selamat pagi,greeting,greeting_4,synthetic_template,validation
+oke cukup deh,closing,closing_5,synthetic_template,test
+akses digilib kampus?,akses_perpustakaan,akses_perpustakaan_2,synthetic_template,train
+"Mau tanya, gimana mengajukan keberatan nilai?",banding_nilai,banding_nilai_4,synthetic_template,validation
+Boleh tahu cara mengajukan cuti?,pengajuan_cuti,pengajuan_cuti_1,synthetic_template,train
+apa syarat daftar kompre?,ujian_komprehensif,ujian_komprehensif_5,synthetic_template,test
+"Min, periode pengisian KRS tanggal berapa?",jadwal_krs,jadwal_krs_3,synthetic_template,train
+ketentuan sanggah nilai ya?,banding_nilai,banding_nilai_5,synthetic_template,test
+"Min, gimana daftar cuti akademik?",pengajuan_cuti,pengajuan_cuti_4,synthetic_template,validation
+hai kak,greeting,greeting_2,synthetic_template,train
+gimana menghitung IPK dong,hitung_ipk,hitung_ipk_3,synthetic_template,train
+Saya ingin tahu: gimana pembayaran uang kuliah.,cara_bayar_ukt,cara_bayar_ukt_2,synthetic_template,train
+assalamualaikum!,greeting,greeting_3,synthetic_template,train
+di mana cek nilai semester ya?,cek_khs,cek_khs_2,synthetic_template,train
+Mohon informasi: kapan ospek kampus.,jadwal_pbak,jadwal_pbak_5,synthetic_template,test
+Mohon informasi: tanggal pengurusan cuti.,jadwal_cuti,jadwal_cuti_5,synthetic_template,test
+deadline pengajuan cuti semester ya?,jadwal_cuti,jadwal_cuti_4,synthetic_template,validation
+kapan masa perkuliahan berakhir ya?,jadwal_kuliah,jadwal_kuliah_5,synthetic_template,test
+"Tolong info, gimana login aplikasi KKN.",cara_kkn,cara_kkn_2,synthetic_template,train
+Saya ingin tahu: periode pengisian KRS tanggal berapa.,jadwal_krs,jadwal_krs_3,synthetic_template,train
+"Kak, jadwal pengenalan kampus?",jadwal_pbak,jadwal_pbak_2,synthetic_template,train
+Boleh tahu lihat hasil studi lewat apa?,cek_khs,cek_khs_5,synthetic_template,test
+Saya ingin tahu: UAS mulai tanggal berapa.,jadwal_uas,jadwal_uas_3,synthetic_template,train
+Mohon informasi: portal katalog buku UIN.,akses_perpustakaan,akses_perpustakaan_3,synthetic_template,train
+Saya ingin tahu: cara kalkulasi IPK.,hitung_ipk,hitung_ipk_5,synthetic_template,test
+Mohon informasi: UTS mulai tanggal berapa.,jadwal_uts,jadwal_uts_3,synthetic_template,train
+"Min, prosedur permohonan cuti?",pengajuan_cuti,pengajuan_cuti_2,synthetic_template,train
+Saya ingin tahu: jadwal kuliah kerja nyata.,jadwal_kkn,jadwal_kkn_2,synthetic_template,train
+Saya ingin tahu: syarat cuti kuliah.,syarat_cuti,syarat_cuti_1,synthetic_template,train
+"Mau tanya, informasi KIP Kuliah?",kip_kuliah,kip_kuliah_1,synthetic_template,train
+Saya ingin tahu: periode SP kampus.,jadwal_semester_antara,jadwal_semester_antara_3,synthetic_template,train
+"Kak, syarat cuti kuliah?",syarat_cuti,syarat_cuti_1,synthetic_template,train
+sampai jumpa kak,closing,closing_3,synthetic_template,train
+Saya ingin tahu: kapan nilai semester diproses.,jadwal_nilai,jadwal_nilai_5,synthetic_template,test
+"Kak, syarat beasiswa KIP?",kip_kuliah,kip_kuliah_3,synthetic_template,train
+Saya ingin tahu: cara banding nilai.,banding_nilai,banding_nilai_1,synthetic_template,train
+jadwal pengisian nilai?,jadwal_nilai,jadwal_nilai_2,synthetic_template,train
+permisi,greeting,greeting_5,synthetic_template,test
+"Kak, ketentuan ujian kompre?",ujian_komprehensif,ujian_komprehensif_3,synthetic_template,train
+Mohon informasi: portal pembelajaran daring.,akses_lms,akses_lms_5,synthetic_template,test
+"Mau tanya, di mana unduh panduan akademik?",pedoman_akademik,pedoman_akademik_2,synthetic_template,train
+"Mau tanya, kapan semester pendek?",jadwal_semester_antara,jadwal_semester_antara_1,synthetic_template,train
+periode pengisian KRS tanggal berapa?,jadwal_krs,jadwal_krs_3,synthetic_template,train
+selamat pagi semuanya,greeting,greeting_4,synthetic_template,validation
+berapa lama boleh cuti dong,syarat_cuti,syarat_cuti_5,synthetic_template,test
+Mohon informasi: jumlah SKS tamat kuliah.,syarat_sks_lulus,syarat_sks_lulus_4,synthetic_template,validation
+kapan nilai semester diproses dong,jadwal_nilai,jadwal_nilai_5,synthetic_template,test
+"Kak, minimal SKS untuk menyelesaikan S1?",syarat_sks_lulus,syarat_sks_lulus_5,synthetic_template,test
+"Mau tanya, cara daftar KKN?",cara_kkn,cara_kkn_1,synthetic_template,train
+"Kak, jadwal ujian tengah semester?",jadwal_uts,jadwal_uts_2,synthetic_template,train
+"Tolong info, gimana kontrak mata kuliah.",cara_krs,cara_krs_2,synthetic_template,train
+Mohon informasi: gimana buka kartu hasil studi.,cek_khs,cek_khs_3,synthetic_template,train
+"Min, gimana menghitung IPK?",hitung_ipk,hitung_ipk_3,synthetic_template,train
+Mohon informasi: syarat cuti kuliah.,syarat_cuti,syarat_cuti_1,synthetic_template,train
+kapan semester pendek ya?,jadwal_semester_antara,jadwal_semester_antara_1,synthetic_template,train
+"Min, di mana cek nilai semester?",cek_khs,cek_khs_2,synthetic_template,train
+Mohon informasi: di mana unduh panduan akademik.,pedoman_akademik,pedoman_akademik_2,synthetic_template,train
+makasih banyak admin,closing,closing_2,synthetic_template,train
+Boleh tahu gimana mengajukan keberatan nilai?,banding_nilai,banding_nilai_4,synthetic_template,validation
+"Tolong info, daftar beasiswa UIN.",jenis_beasiswa,jenis_beasiswa_3,synthetic_template,train
+Boleh tahu cara bayar UKT?,cara_bayar_ukt,cara_bayar_ukt_1,synthetic_template,train
+jenis bantuan pendidikan kampus?,jenis_beasiswa,jenis_beasiswa_2,synthetic_template,train
+Boleh tahu LMS UIN apa?,akses_lms,akses_lms_3,synthetic_template,train
+portal pembelajaran daring dong,akses_lms,akses_lms_5,synthetic_template,test
+"Kak, minimal SKS lulus S1?",syarat_sks_lulus,syarat_sks_lulus_1,synthetic_template,train
+terima kasih semuanya,closing,closing_1,synthetic_template,train
+"Mau tanya, cara ambil matkul di SALAM?",cara_krs,cara_krs_4,synthetic_template,validation
+"Tolong info, syarat cuti kuliah.",syarat_cuti,syarat_cuti_1,synthetic_template,train
+hai!,greeting,greeting_2,synthetic_template,train
+Boleh tahu pedoman akademik FST ada di mana?,pedoman_akademik,pedoman_akademik_4,synthetic_template,validation
+UAS mulai tanggal berapa dong,jadwal_uas,jadwal_uas_3,synthetic_template,train
+"Kak, pedoman akademik FST ada di mana?",pedoman_akademik,pedoman_akademik_4,synthetic_template,validation
+"Kak, rekomendasi film horor?",out_of_scope,out_of_scope_5,synthetic_template,test
+pilihan beasiswa mahasiswa?,jenis_beasiswa,jenis_beasiswa_4,synthetic_template,validation
+Saya ingin tahu: portal katalog buku UIN.,akses_perpustakaan,akses_perpustakaan_3,synthetic_template,train
+cara hitung IPK?,hitung_ipk,hitung_ipk_1,synthetic_template,train
+"Kak, periode ujian akhir?",jadwal_uas,jadwal_uas_4,synthetic_template,validation
+kapan ujian tengah kuliah ya?,jadwal_uts,jadwal_uts_5,synthetic_template,test
+"Kak, alur pengurusan cuti?",pengajuan_cuti,pengajuan_cuti_5,synthetic_template,test
+Boleh tahu cara kalkulasi IPK?,hitung_ipk,hitung_ipk_5,synthetic_template,test
+"Tolong info, limit kredit kuliah.",batas_sks,batas_sks_4,synthetic_template,validation
+Boleh tahu portal pendaftaran KIP?,kip_kuliah,kip_kuliah_5,synthetic_template,test
+jadwal KIP mahasiswa baru ya?,kip_kuliah,kip_kuliah_4,synthetic_template,validation
+sampai jumpa,closing,closing_3,synthetic_template,train
+"Mau tanya, kapan pengajuan cuti dibuka?",jadwal_cuti,jadwal_cuti_1,synthetic_template,train
+gimana login aplikasi KKN?,cara_kkn,cara_kkn_2,synthetic_template,train
+"Tolong info, kapan UAS.",jadwal_uas,jadwal_uas_1,synthetic_template,train
+"Min, dokumen peraturan akademik?",pedoman_akademik,pedoman_akademik_5,synthetic_template,test
+Mohon informasi: jadwal ujian akhir semester.,jadwal_uas,jadwal_uas_2,synthetic_template,train
+periode orientasi mahasiswa baru dong,jadwal_pbak,jadwal_pbak_4,synthetic_template,validation
+"Kak, cara akses buku aturan kuliah?",pedoman_akademik,pedoman_akademik_3,synthetic_template,train
+Mohon informasi: kapan PBAK.,jadwal_pbak,jadwal_pbak_1,synthetic_template,train
+"Kak, cara daftar KIP?",kip_kuliah,kip_kuliah_2,synthetic_template,train
+"Mau tanya, gimana pembayaran uang kuliah?",cara_bayar_ukt,cara_bayar_ukt_2,synthetic_template,train
+"Kak, portal katalog buku UIN?",akses_perpustakaan,akses_perpustakaan_3,synthetic_template,train
+platform e learning kampus dong,akses_lms,akses_lms_2,synthetic_template,train
+cara daftar KKN?,cara_kkn,cara_kkn_1,synthetic_template,train
+"Min, ketentuan ujian kompre?",ujian_komprehensif,ujian_komprehensif_3,synthetic_template,train
+Boleh tahu batas jumlah SKS semester?,batas_sks,batas_sks_2,synthetic_template,train
+"Tolong info, alamat web akademik.",akses_salam,akses_salam_2,synthetic_template,train
+Boleh tahu pilihan beasiswa mahasiswa?,jenis_beasiswa,jenis_beasiswa_4,synthetic_template,validation
+KKN mulai tanggal berapa ya?,jadwal_kkn,jadwal_kkn_4,synthetic_template,validation
+"Min, surat cuti diajukan ke siapa?",pengajuan_cuti,pengajuan_cuti_3,synthetic_template,train
+"Tolong info, cara hitung IPK.",hitung_ipk,hitung_ipk_1,synthetic_template,train
+"Mau tanya, alamat web akademik?",akses_salam,akses_salam_2,synthetic_template,train
+"Tolong info, syarat beasiswa KIP.",kip_kuliah,kip_kuliah_3,synthetic_template,train
+periode belajar semester ya?,jadwal_kuliah,jadwal_kuliah_3,synthetic_template,train
+Saya ingin tahu: cara mengajukan cuti.,pengajuan_cuti,pengajuan_cuti_1,synthetic_template,train
+"Mau tanya, ketentuan cuti akademik?",syarat_cuti,syarat_cuti_3,synthetic_template,train
+Mohon informasi: cara cari buku perpustakaan.,akses_perpustakaan,akses_perpustakaan_1,synthetic_template,train
+batas waktu protes nilai dong,banding_nilai,banding_nilai_2,synthetic_template,train
+"Min, portal akademik UIN?",akses_salam,akses_salam_4,synthetic_template,validation
+periode pelaksanaan KKN?,jadwal_kkn,jadwal_kkn_3,synthetic_template,train
+Boleh tahu periode bayar biaya semester?,jadwal_ukt,jadwal_ukt_4,synthetic_template,validation
+"Min, rumus indeks prestasi kumulatif?",hitung_ipk,hitung_ipk_2,synthetic_template,train
+minimal SKS lulus S1?,syarat_sks_lulus,syarat_sks_lulus_1,synthetic_template,train
+gimana login aplikasi KKN dong,cara_kkn,cara_kkn_2,synthetic_template,train
+"Kak, cara merawat kucing?",out_of_scope,out_of_scope_4,synthetic_template,validation
+Boleh tahu akses digilib kampus?,akses_perpustakaan,akses_perpustakaan_2,synthetic_template,train
+"Min, rekomendasi film horor?",out_of_scope,out_of_scope_5,synthetic_template,test
+Mohon informasi: gimana menghitung IPK.,hitung_ipk,hitung_ipk_3,synthetic_template,train
+limit kredit kuliah?,batas_sks,batas_sks_4,synthetic_template,validation
+"Mau tanya, jenis bantuan pendidikan kampus?",jenis_beasiswa,jenis_beasiswa_2,synthetic_template,train
+"Tolong info, periode pelaksanaan KKN.",jadwal_kkn,jadwal_kkn_3,synthetic_template,train
+metode pembayaran biaya semester?,cara_bayar_ukt,cara_bayar_ukt_4,synthetic_template,validation
+hai nih,greeting,greeting_2,synthetic_template,train
+permisi kak,greeting,greeting_5,synthetic_template,test
+"Min, portal pendaftaran KIP?",kip_kuliah,kip_kuliah_5,synthetic_template,test
+Saya ingin tahu: kapan bayar UKT.,jadwal_ukt,jadwal_ukt_1,synthetic_template,train
+Boleh tahu link SALAM apa?,akses_salam,akses_salam_1,synthetic_template,train
+Boleh tahu portal pembelajaran daring?,akses_lms,akses_lms_5,synthetic_template,test
+"Kak, akses akun KKN?",cara_kkn,cara_kkn_4,synthetic_template,validation
+cara daftar KIP dong,kip_kuliah,kip_kuliah_2,synthetic_template,train
+alamat web akademik ya?,akses_salam,akses_salam_2,synthetic_template,train
+Mohon informasi: kapan isi KRS.,jadwal_krs,jadwal_krs_1,synthetic_template,train
+"Tolong info, resep nasi goreng.",out_of_scope,out_of_scope_1,synthetic_template,train
+"Kak, periode pendaftaran cuti?",jadwal_cuti,jadwal_cuti_3,synthetic_template,train
+"Kak, cara bayar UKT?",cara_bayar_ukt,cara_bayar_ukt_1,synthetic_template,train
+Saya ingin tahu: kapan ujian tengah kuliah.,jadwal_uts,jadwal_uts_5,synthetic_template,test
+Saya ingin tahu: cara lihat KHS.,cek_khs,cek_khs_1,synthetic_template,train
+Boleh tahu maksimal ambil SKS berapa?,batas_sks,batas_sks_1,synthetic_template,train
+dadah admin,closing,closing_4,synthetic_template,validation
+"Tolong info, jenis bantuan pendidikan kampus.",jenis_beasiswa,jenis_beasiswa_2,synthetic_template,train
+resep nasi goreng ya?,out_of_scope,out_of_scope_1,synthetic_template,train
+Saya ingin tahu: prosedur transfer UKT.,cara_bayar_ukt,cara_bayar_ukt_5,synthetic_template,test
+Saya ingin tahu: siapa yang boleh cuti.,syarat_cuti,syarat_cuti_4,synthetic_template,validation
+permisi min,greeting,greeting_5,synthetic_template,test
+cara merawat kucing?,out_of_scope,out_of_scope_4,synthetic_template,validation
+gimana buka kartu hasil studi ya?,cek_khs,cek_khs_3,synthetic_template,train
+"Mau tanya, portal katalog buku UIN?",akses_perpustakaan,akses_perpustakaan_3,synthetic_template,train
+di mana input KRS ya?,cara_krs,cara_krs_3,synthetic_template,train
+Boleh tahu jadwal KIP mahasiswa baru?,kip_kuliah,kip_kuliah_4,synthetic_template,validation
+portal pendaftaran kuliah kerja nyata?,cara_kkn,cara_kkn_3,synthetic_template,train
+"Tolong info, portal katalog buku UIN.",akses_perpustakaan,akses_perpustakaan_3,synthetic_template,train
+Boleh tahu perhitungan IPK dari nilai dan SKS?,hitung_ipk,hitung_ipk_4,synthetic_template,validation
+kapan UAS?,jadwal_uas,jadwal_uas_1,synthetic_template,train
+"Min, jadwal KRS semester ini?",jadwal_krs,jadwal_krs_5,synthetic_template,test
+Mohon informasi: periode pengisian KRS tanggal berapa.,jadwal_krs,jadwal_krs_3,synthetic_template,train
+Saya ingin tahu: syarat ujian komprehensif.,ujian_komprehensif,ujian_komprehensif_1,synthetic_template,train
+"Tolong info, kapan UTS.",jadwal_uts,jadwal_uts_1,synthetic_template,train
+Mohon informasi: periode pelaksanaan KKN.,jadwal_kkn,jadwal_kkn_3,synthetic_template,train
+periode mid semester?,jadwal_uts,jadwal_uts_4,synthetic_template,validation
+"Min, minimal SKS lulus S1?",syarat_sks_lulus,syarat_sks_lulus_1,synthetic_template,train
+deadline pengajuan cuti semester dong,jadwal_cuti,jadwal_cuti_4,synthetic_template,validation
+kapan ujian tengah kuliah?,jadwal_uts,jadwal_uts_5,synthetic_template,test
+Saya ingin tahu: cara daftar KIP.,kip_kuliah,kip_kuliah_2,synthetic_template,train
+cara akses buku aturan kuliah ya?,pedoman_akademik,pedoman_akademik_3,synthetic_template,train
+KKN mulai tanggal berapa dong,jadwal_kkn,jadwal_kkn_4,synthetic_template,validation
+Mohon informasi: prosedur mengisi kartu rencana studi.,cara_krs,cara_krs_5,synthetic_template,test
+"Tolong info, kapan masa perkuliahan berakhir.",jadwal_kuliah,jadwal_kuliah_5,synthetic_template,test
+gimana daftar cuti akademik ya?,pengajuan_cuti,pengajuan_cuti_4,synthetic_template,validation
+alur pengurusan cuti dong,pengajuan_cuti,pengajuan_cuti_5,synthetic_template,test
+Saya ingin tahu: periode pendaftaran cuti.,jadwal_cuti,jadwal_cuti_3,synthetic_template,train
+"Min, boleh kontrak berapa SKS?",batas_sks,batas_sks_3,synthetic_template,train
+kapan final exam kampus?,jadwal_uas,jadwal_uas_5,synthetic_template,test
+Boleh tahu cara ambil matkul di SALAM?,cara_krs,cara_krs_4,synthetic_template,validation
+periode pendaftaran cuti ya?,jadwal_cuti,jadwal_cuti_3,synthetic_template,train
+"Tolong info, bayar UKT lewat apa.",cara_bayar_ukt,cara_bayar_ukt_3,synthetic_template,train
+"Tolong info, informasi KIP Kuliah.",kip_kuliah,kip_kuliah_1,synthetic_template,train
+Mohon informasi: jadwal kuliah kerja nyata.,jadwal_kkn,jadwal_kkn_2,synthetic_template,train
+"Mau tanya, pedoman akademik FST ada di mana?",pedoman_akademik,pedoman_akademik_4,synthetic_template,validation
+"Mau tanya, di mana buka SALAM?",akses_salam,akses_salam_3,synthetic_template,train
+"Mau tanya, jadwal kuliah kerja nyata?",jadwal_kkn,jadwal_kkn_2,synthetic_template,train
+"Mau tanya, akses koleksi digital perpustakaan?",akses_perpustakaan,akses_perpustakaan_5,synthetic_template,test
+"Tolong info, boleh kontrak berapa SKS.",batas_sks,batas_sks_3,synthetic_template,train
+jadwal ujian tengah semester dong,jadwal_uts,jadwal_uts_2,synthetic_template,train
+"Kak, tanggal pengurusan cuti?",jadwal_cuti,jadwal_cuti_5,synthetic_template,test
+Mohon informasi: cara akses eknows.,akses_lms,akses_lms_1,synthetic_template,train
+"Mau tanya, cara hitung IPK?",hitung_ipk,hitung_ipk_1,synthetic_template,train
+dadah kak,closing,closing_4,synthetic_template,validation
+Saya ingin tahu: periode belajar semester.,jadwal_kuliah,jadwal_kuliah_3,synthetic_template,train
+periode pendaftaran cuti?,jadwal_cuti,jadwal_cuti_3,synthetic_template,train
+"Kak, surat cuti diajukan ke siapa?",pengajuan_cuti,pengajuan_cuti_3,synthetic_template,train
+"Tolong info, berapa lama boleh cuti.",syarat_cuti,syarat_cuti_5,synthetic_template,test
+kapan KKN ya?,jadwal_kkn,jadwal_kkn_1,synthetic_template,train
+prediksi skor bola?,out_of_scope,out_of_scope_2,synthetic_template,train
+Mohon informasi: jadwal ujian tengah semester.,jadwal_uts,jadwal_uts_2,synthetic_template,train
+"Tolong info, kapan final exam kampus.",jadwal_uas,jadwal_uas_5,synthetic_template,test
+"Kak, jadwal awal perkuliahan?",jadwal_kuliah,jadwal_kuliah_2,synthetic_template,train
+kapan isi KRS?,jadwal_krs,jadwal_krs_1,synthetic_template,train
+"Tolong info, cara daftar KKN.",cara_kkn,cara_kkn_1,synthetic_template,train
+"Kak, minimal SKS untuk cuti?",syarat_cuti,syarat_cuti_2,synthetic_template,train
+Mohon informasi: di mana cek nilai semester.,cek_khs,cek_khs_2,synthetic_template,train
+kapan mulai kuliah dong,jadwal_kuliah,jadwal_kuliah_1,synthetic_template,train
+"Mau tanya, siapa yang boleh cuti?",syarat_cuti,syarat_cuti_4,synthetic_template,validation
+gimana daftar cuti akademik?,pengajuan_cuti,pengajuan_cuti_4,synthetic_template,validation
+Boleh tahu kapan dosen input nilai?,jadwal_nilai,jadwal_nilai_1,synthetic_template,train
+Boleh tahu berapa kredit untuk lulus sarjana?,syarat_sks_lulus,syarat_sks_lulus_2,synthetic_template,train
+"Kak, gimana login aplikasi KKN?",cara_kkn,cara_kkn_2,synthetic_template,train
+"Tolong info, minimal SKS untuk menyelesaikan S1.",syarat_sks_lulus,syarat_sks_lulus_5,synthetic_template,test
+jadwal ujian akhir semester?,jadwal_uas,jadwal_uas_2,synthetic_template,train
+Mohon informasi: cara mengajukan cuti.,pengajuan_cuti,pengajuan_cuti_1,synthetic_template,train
+"Mau tanya, semester pendek mulai tanggal berapa?",jadwal_semester_antara,jadwal_semester_antara_4,synthetic_template,validation
+jadwal cuti semester dong,jadwal_cuti,jadwal_cuti_2,synthetic_template,train
+Boleh tahu KKN mulai tanggal berapa?,jadwal_kkn,jadwal_kkn_4,synthetic_template,validation
+"Tolong info, gimana daftar cuti akademik.",pengajuan_cuti,pengajuan_cuti_4,synthetic_template,validation
+Mohon informasi: prosedur permohonan cuti.,pengajuan_cuti,pengajuan_cuti_2,synthetic_template,train
+oke cukup nih,closing,closing_5,synthetic_template,test
+cara cari buku perpustakaan?,akses_perpustakaan,akses_perpustakaan_1,synthetic_template,train
+"Tolong info, PBAK tanggal berapa.",jadwal_pbak,jadwal_pbak_3,synthetic_template,train
+"Tolong info, terakhir bayar UKT tanggal berapa.",jadwal_ukt,jadwal_ukt_5,synthetic_template,test
+"Tolong info, akses akun KKN.",cara_kkn,cara_kkn_4,synthetic_template,validation
+Mohon informasi: macam program beasiswa.,jenis_beasiswa,jenis_beasiswa_5,synthetic_template,test
+"Tolong info, cara lihat KHS.",cek_khs,cek_khs_1,synthetic_template,train
+"Tolong info, kapan isi KRS.",jadwal_krs,jadwal_krs_1,synthetic_template,train
+Saya ingin tahu: portal pembelajaran daring.,akses_lms,akses_lms_5,synthetic_template,test
+nilai salah bisa banding?,banding_nilai,banding_nilai_3,synthetic_template,train
+"Kak, boleh kontrak berapa SKS?",batas_sks,batas_sks_3,synthetic_template,train
+sampai jumpa semuanya,closing,closing_3,synthetic_template,train
+hai,greeting,greeting_2,synthetic_template,train
+cara cari buku perpustakaan dong,akses_perpustakaan,akses_perpustakaan_1,synthetic_template,train
+"Min, portal pembelajaran daring?",akses_lms,akses_lms_5,synthetic_template,test
+"Tolong info, langkah awal registrasi KKN.",cara_kkn,cara_kkn_5,synthetic_template,test
+Saya ingin tahu: apa syarat daftar kompre.,ujian_komprehensif,ujian_komprehensif_5,synthetic_template,test
+"Min, ada beasiswa apa saja?",jenis_beasiswa,jenis_beasiswa_1,synthetic_template,train
+Saya ingin tahu: akses akun KKN.,cara_kkn,cara_kkn_4,synthetic_template,validation
+"Mau tanya, UTS mulai tanggal berapa?",jadwal_uts,jadwal_uts_3,synthetic_template,train
+di mana input KRS dong,cara_krs,cara_krs_3,synthetic_template,train
+Mohon informasi: syarat ujian komprehensif.,ujian_komprehensif,ujian_komprehensif_1,synthetic_template,train
+Saya ingin tahu: semester pendek mulai tanggal berapa.,jadwal_semester_antara,jadwal_semester_antara_4,synthetic_template,validation
+ketentuan ujian kompre ya?,ujian_komprehensif,ujian_komprehensif_3,synthetic_template,train
+"Min, gimana mengajukan keberatan nilai?",banding_nilai,banding_nilai_4,synthetic_template,validation
+Boleh tahu bagaimana cara mengisi KRS?,cara_krs,cara_krs_1,synthetic_template,train
+periode pendaftaran cuti dong,jadwal_cuti,jadwal_cuti_3,synthetic_template,train
+jadwal kuliah kerja nyata dong,jadwal_kkn,jadwal_kkn_2,synthetic_template,train
+assalamualaikum kak,greeting,greeting_3,synthetic_template,train
+Saya ingin tahu: jenis bantuan pendidikan kampus.,jenis_beasiswa,jenis_beasiswa_2,synthetic_template,train
+"Kak, ketentuan cuti akademik?",syarat_cuti,syarat_cuti_3,synthetic_template,train
+dadah nih,closing,closing_4,synthetic_template,validation
+"Mau tanya, resep nasi goreng?",out_of_scope,out_of_scope_1,synthetic_template,train
+"Mau tanya, periode pendaftaran cuti?",jadwal_cuti,jadwal_cuti_3,synthetic_template,train
+Boleh tahu jadwal kuliah kerja nyata?,jadwal_kkn,jadwal_kkn_2,synthetic_template,train
+Mohon informasi: kapan nilai semester diproses.,jadwal_nilai,jadwal_nilai_5,synthetic_template,test
+jadwal KRS semester ini dong,jadwal_krs,jadwal_krs_5,synthetic_template,test
+Boleh tahu cara hitung IPK?,hitung_ipk,hitung_ipk_1,synthetic_template,train
+dadah!,closing,closing_4,synthetic_template,validation
+Mohon informasi: surat cuti diajukan ke siapa.,pengajuan_cuti,pengajuan_cuti_3,synthetic_template,train
+Boleh tahu jenis bantuan pendidikan kampus?,jenis_beasiswa,jenis_beasiswa_2,synthetic_template,train
+"Mau tanya, URL sistem akademik?",akses_salam,akses_salam_5,synthetic_template,test
+cara lihat KHS dong,cek_khs,cek_khs_1,synthetic_template,train
+Mohon informasi: cara hitung IPK.,hitung_ipk,hitung_ipk_1,synthetic_template,train
+"Tolong info, di mana unduh panduan akademik.",pedoman_akademik,pedoman_akademik_2,synthetic_template,train
+Saya ingin tahu: di mana input KRS.,cara_krs,cara_krs_3,synthetic_template,train
+"Tolong info, jadwal KIP mahasiswa baru.",kip_kuliah,kip_kuliah_4,synthetic_template,validation
+"Kak, UTS mulai tanggal berapa?",jadwal_uts,jadwal_uts_3,synthetic_template,train
+Boleh tahu harga motor bekas?,out_of_scope,out_of_scope_3,synthetic_template,train
+halo,greeting,greeting_1,synthetic_template,train
+maksimal ambil SKS berapa dong,batas_sks,batas_sks_1,synthetic_template,train
+"Tolong info, waktu kegiatan KKN.",jadwal_kkn,jadwal_kkn_5,synthetic_template,test
+deadline pengajuan cuti semester?,jadwal_cuti,jadwal_cuti_4,synthetic_template,validation
+"Min, jadwal pengisian nilai?",jadwal_nilai,jadwal_nilai_2,synthetic_template,train
+bagaimana cara mengisi KRS?,cara_krs,cara_krs_1,synthetic_template,train
+waktu kegiatan KKN ya?,jadwal_kkn,jadwal_kkn_5,synthetic_template,test
+"Mau tanya, jadwal pengisian nilai?",jadwal_nilai,jadwal_nilai_2,synthetic_template,train
+"Mau tanya, kuliah aktif tanggal berapa?",jadwal_kuliah,jadwal_kuliah_4,synthetic_template,validation
+Mohon informasi: total SKS syarat kelulusan.,syarat_sks_lulus,syarat_sks_lulus_3,synthetic_template,train
+Boleh tahu jadwal awal perkuliahan?,jadwal_kuliah,jadwal_kuliah_2,synthetic_template,train
+"Tolong info, total SKS syarat kelulusan.",syarat_sks_lulus,syarat_sks_lulus_3,synthetic_template,train
+daftar beasiswa UIN ya?,jenis_beasiswa,jenis_beasiswa_3,synthetic_template,train
+jadwal ujian tengah semester?,jadwal_uts,jadwal_uts_2,synthetic_template,train
+jumlah SKS tamat kuliah ya?,syarat_sks_lulus,syarat_sks_lulus_4,synthetic_template,validation
+cara akses KHS online?,cek_khs,cek_khs_4,synthetic_template,validation
+"Mau tanya, pilihan beasiswa mahasiswa?",jenis_beasiswa,jenis_beasiswa_4,synthetic_template,validation
+"Tolong info, jadwal pengenalan kampus.",jadwal_pbak,jadwal_pbak_2,synthetic_template,train
+Boleh tahu macam program beasiswa?,jenis_beasiswa,jenis_beasiswa_5,synthetic_template,test
+"Kak, gimana daftar cuti akademik?",pengajuan_cuti,pengajuan_cuti_4,synthetic_template,validation
+Mohon informasi: cara ambil matkul di SALAM.,cara_krs,cara_krs_4,synthetic_template,validation
+"Kak, jadwal ujian akhir semester?",jadwal_uas,jadwal_uas_2,synthetic_template,train
+akses akun KKN?,cara_kkn,cara_kkn_4,synthetic_template,validation
+"Tolong info, kapan mulai kuliah.",jadwal_kuliah,jadwal_kuliah_1,synthetic_template,train
+syarat ujian komprehensif?,ujian_komprehensif,ujian_komprehensif_1,synthetic_template,train
+"Tolong info, di mana input KRS.",cara_krs,cara_krs_3,synthetic_template,train
+Mohon informasi: kapan mulai kuliah.,jadwal_kuliah,jadwal_kuliah_1,synthetic_template,train
+"Tolong info, jumlah SKS tamat kuliah.",syarat_sks_lulus,syarat_sks_lulus_4,synthetic_template,validation
+periode SP kampus?,jadwal_semester_antara,jadwal_semester_antara_3,synthetic_template,train
+"Tolong info, kapan boleh ikut kompre.",ujian_komprehensif,ujian_komprehensif_2,synthetic_template,train
+Mohon informasi: portal pendaftaran kuliah kerja nyata.,cara_kkn,cara_kkn_3,synthetic_template,train
+link SALAM apa ya?,akses_salam,akses_salam_1,synthetic_template,train
+periode SP kampus dong,jadwal_semester_antara,jadwal_semester_antara_3,synthetic_template,train
+Boleh tahu limit kredit kuliah?,batas_sks,batas_sks_4,synthetic_template,validation
+"Min, jadwal ujian akhir semester?",jadwal_uas,jadwal_uas_2,synthetic_template,train
+"Tolong info, deadline pengajuan cuti semester.",jadwal_cuti,jadwal_cuti_4,synthetic_template,validation
+"Min, kapan isi KRS?",jadwal_krs,jadwal_krs_1,synthetic_template,train
+prosedur mengisi kartu rencana studi?,cara_krs,cara_krs_5,synthetic_template,test
+Boleh tahu minimal SKS untuk cuti?,syarat_cuti,syarat_cuti_2,synthetic_template,train
+"Tolong info, kapan PBAK.",jadwal_pbak,jadwal_pbak_1,synthetic_template,train
+"Min, resep nasi goreng?",out_of_scope,out_of_scope_1,synthetic_template,train
+kapan bayar UKT ya?,jadwal_ukt,jadwal_ukt_1,synthetic_template,train
+halo 😊,greeting,greeting_1,synthetic_template,train
+"Mau tanya, periode SP kampus?",jadwal_semester_antara,jadwal_semester_antara_3,synthetic_template,train
+Mohon informasi: di mana materi kuliah online.,akses_lms,akses_lms_4,synthetic_template,validation
+berapa SKS paling banyak?,batas_sks,batas_sks_5,synthetic_template,test
+Boleh tahu di mana cek nilai semester?,cek_khs,cek_khs_2,synthetic_template,train
+"Mau tanya, ada beasiswa apa saja?",jenis_beasiswa,jenis_beasiswa_1,synthetic_template,train
+"Kak, cara akses KHS online?",cek_khs,cek_khs_4,synthetic_template,validation
+"Min, ketentuan cuti akademik?",syarat_cuti,syarat_cuti_3,synthetic_template,train
+"Min, syarat cuti kuliah?",syarat_cuti,syarat_cuti_1,synthetic_template,train
+"Kak, prediksi skor bola?",out_of_scope,out_of_scope_2,synthetic_template,train
+dadah 😊,closing,closing_4,synthetic_template,validation
+Saya ingin tahu: jadwal ujian tengah semester.,jadwal_uts,jadwal_uts_2,synthetic_template,train
+Boleh tahu periode mid semester?,jadwal_uts,jadwal_uts_4,synthetic_template,validation
+"Kak, resep nasi goreng?",out_of_scope,out_of_scope_1,synthetic_template,train
+Mohon informasi: UAS mulai tanggal berapa.,jadwal_uas,jadwal_uas_3,synthetic_template,train
+"Mau tanya, jadwal ujian tengah semester?",jadwal_uts,jadwal_uts_2,synthetic_template,train
+"Tolong info, prosedur permohonan cuti.",pengajuan_cuti,pengajuan_cuti_2,synthetic_template,train
+Mohon informasi: gimana mengajukan keberatan nilai.,banding_nilai,banding_nilai_4,synthetic_template,validation
+Boleh tahu kapan kontrak matkul?,jadwal_krs,jadwal_krs_2,synthetic_template,train
+halo semuanya,greeting,greeting_1,synthetic_template,train
+Saya ingin tahu: prosedur permohonan cuti.,pengajuan_cuti,pengajuan_cuti_2,synthetic_template,train
+"Mau tanya, batas waktu protes nilai?",banding_nilai,banding_nilai_2,synthetic_template,train
+"Tolong info, kapan ospek kampus.",jadwal_pbak,jadwal_pbak_5,synthetic_template,test
+waktu perkuliahan semester antara ya?,jadwal_semester_antara,jadwal_semester_antara_5,synthetic_template,test
+"Tolong info, siapa yang boleh cuti.",syarat_cuti,syarat_cuti_4,synthetic_template,validation
+Boleh tahu informasi KIP Kuliah?,kip_kuliah,kip_kuliah_1,synthetic_template,train
+maksimal ambil SKS berapa?,batas_sks,batas_sks_1,synthetic_template,train
+"Min, persyaratan ikut komprehensif?",ujian_komprehensif,ujian_komprehensif_4,synthetic_template,validation
+jenis bantuan pendidikan kampus ya?,jenis_beasiswa,jenis_beasiswa_2,synthetic_template,train
+"Kak, UAS mulai tanggal berapa?",jadwal_uas,jadwal_uas_3,synthetic_template,train
+ketentuan ujian kompre?,ujian_komprehensif,ujian_komprehensif_3,synthetic_template,train
+Boleh tahu di mana materi kuliah online?,akses_lms,akses_lms_4,synthetic_template,validation
+Boleh tahu cara akses KHS online?,cek_khs,cek_khs_4,synthetic_template,validation
+"Kak, cara banding nilai?",banding_nilai,banding_nilai_1,synthetic_template,train
+cara bayar UKT?,cara_bayar_ukt,cara_bayar_ukt_1,synthetic_template,train
+kapan UTS ya?,jadwal_uts,jadwal_uts_1,synthetic_template,train
+"Tolong info, syarat ujian komprehensif.",ujian_komprehensif,ujian_komprehensif_1,synthetic_template,train
+portal akademik UIN dong,akses_salam,akses_salam_4,synthetic_template,validation
+Saya ingin tahu: kapan kontrak matkul.,jadwal_krs,jadwal_krs_2,synthetic_template,train
+terakhir bayar UKT tanggal berapa dong,jadwal_ukt,jadwal_ukt_5,synthetic_template,test
+Mohon informasi: ketentuan ujian kompre.,ujian_komprehensif,ujian_komprehensif_3,synthetic_template,train
+Boleh tahu portal akademik UIN?,akses_salam,akses_salam_4,synthetic_template,validation
+prosedur permohonan cuti ya?,pengajuan_cuti,pengajuan_cuti_2,synthetic_template,train
+jadwal ujian akhir semester dong,jadwal_uas,jadwal_uas_2,synthetic_template,train
+selamat pagi admin,greeting,greeting_4,synthetic_template,validation
+"Tolong info, berapa kredit untuk lulus sarjana.",syarat_sks_lulus,syarat_sks_lulus_2,synthetic_template,train
+perhitungan IPK dari nilai dan SKS dong,hitung_ipk,hitung_ipk_4,synthetic_template,validation
+"Tolong info, alur pengurusan cuti.",pengajuan_cuti,pengajuan_cuti_5,synthetic_template,test
+di mana cek nilai semester dong,cek_khs,cek_khs_2,synthetic_template,train
+limit kredit kuliah ya?,batas_sks,batas_sks_4,synthetic_template,validation
+"Min, alur pengurusan cuti?",pengajuan_cuti,pengajuan_cuti_5,synthetic_template,test
+portal katalog buku UIN?,akses_perpustakaan,akses_perpustakaan_3,synthetic_template,train
+"Min, syarat ujian komprehensif?",ujian_komprehensif,ujian_komprehensif_1,synthetic_template,train
+cara daftar KKN dong,cara_kkn,cara_kkn_1,synthetic_template,train
+"Min, gimana pembayaran uang kuliah?",cara_bayar_ukt,cara_bayar_ukt_2,synthetic_template,train
+"Kak, cara ambil matkul di SALAM?",cara_krs,cara_krs_4,synthetic_template,validation
+maksimal ambil SKS berapa ya?,batas_sks,batas_sks_1,synthetic_template,train
+Boleh tahu kapan boleh ikut kompre?,ujian_komprehensif,ujian_komprehensif_2,synthetic_template,train
+Mohon informasi: kapan ujian tengah kuliah.,jadwal_uts,jadwal_uts_5,synthetic_template,test
+Boleh tahu periode pelaksanaan KKN?,jadwal_kkn,jadwal_kkn_3,synthetic_template,train
+"Kak, perhitungan IPK dari nilai dan SKS?",hitung_ipk,hitung_ipk_4,synthetic_template,validation
+Saya ingin tahu: periode bayar biaya semester.,jadwal_ukt,jadwal_ukt_4,synthetic_template,validation
+terakhir bayar UKT tanggal berapa?,jadwal_ukt,jadwal_ukt_5,synthetic_template,test
+deadline dosen memasukkan nilai?,jadwal_nilai,jadwal_nilai_4,synthetic_template,validation
+gimana pembayaran uang kuliah ya?,cara_bayar_ukt,cara_bayar_ukt_2,synthetic_template,train
+portal pembelajaran daring?,akses_lms,akses_lms_5,synthetic_template,test
+Boleh tahu deadline uang kuliah?,jadwal_ukt,jadwal_ukt_2,synthetic_template,train
+"Mau tanya, periode belajar semester?",jadwal_kuliah,jadwal_kuliah_3,synthetic_template,train
+"Min, di mana cari repository skripsi?",akses_perpustakaan,akses_perpustakaan_4,synthetic_template,validation
+Saya ingin tahu: LMS UIN apa.,akses_lms,akses_lms_3,synthetic_template,train
+Boleh tahu cara akses buku aturan kuliah?,pedoman_akademik,pedoman_akademik_3,synthetic_template,train
+Boleh tahu apa syarat daftar kompre?,ujian_komprehensif,ujian_komprehensif_5,synthetic_template,test
+"Mau tanya, kapan bayar UKT?",jadwal_ukt,jadwal_ukt_1,synthetic_template,train
+"Min, deadline uang kuliah?",jadwal_ukt,jadwal_ukt_2,synthetic_template,train
+"Mau tanya, alur pengurusan cuti?",pengajuan_cuti,pengajuan_cuti_5,synthetic_template,test
+minimal SKS untuk menyelesaikan S1 dong,syarat_sks_lulus,syarat_sks_lulus_5,synthetic_template,test
+batas waktu protes nilai?,banding_nilai,banding_nilai_2,synthetic_template,train
+Boleh tahu persyaratan ikut komprehensif?,ujian_komprehensif,ujian_komprehensif_4,synthetic_template,validation
+Saya ingin tahu: deadline uang kuliah.,jadwal_ukt,jadwal_ukt_2,synthetic_template,train
+Mohon informasi: lihat hasil studi lewat apa.,cek_khs,cek_khs_5,synthetic_template,test
+"Min, cara mengajukan cuti?",pengajuan_cuti,pengajuan_cuti_1,synthetic_template,train
+deadline dosen memasukkan nilai dong,jadwal_nilai,jadwal_nilai_4,synthetic_template,validation
+"Min, jadwal awal perkuliahan?",jadwal_kuliah,jadwal_kuliah_2,synthetic_template,train
+Boleh tahu dokumen peraturan akademik?,pedoman_akademik,pedoman_akademik_5,synthetic_template,test
+gimana mengajukan keberatan nilai dong,banding_nilai,banding_nilai_4,synthetic_template,validation
+makasih banyak!,closing,closing_2,synthetic_template,train
+siapa yang boleh cuti ya?,syarat_cuti,syarat_cuti_4,synthetic_template,validation
+"Kak, portal akademik UIN?",akses_salam,akses_salam_4,synthetic_template,validation
+"Tolong info, berapa SKS paling banyak.",batas_sks,batas_sks_5,synthetic_template,test
+Saya ingin tahu: portal pendaftaran KIP.,kip_kuliah,kip_kuliah_5,synthetic_template,test
+kapan isi KRS ya?,jadwal_krs,jadwal_krs_1,synthetic_template,train
+Boleh tahu syarat beasiswa KIP?,kip_kuliah,kip_kuliah_3,synthetic_template,train
+"Min, kuliah aktif tanggal berapa?",jadwal_kuliah,jadwal_kuliah_4,synthetic_template,validation
+"Min, PBAK tanggal berapa?",jadwal_pbak,jadwal_pbak_3,synthetic_template,train
+permisi nih,greeting,greeting_5,synthetic_template,test
+"Min, cara akses KHS online?",cek_khs,cek_khs_4,synthetic_template,validation
+Mohon informasi: pedoman akademik FST ada di mana.,pedoman_akademik,pedoman_akademik_4,synthetic_template,validation
+jadwal pengenalan kampus dong,jadwal_pbak,jadwal_pbak_2,synthetic_template,train
+"Mau tanya, KKN mulai tanggal berapa?",jadwal_kkn,jadwal_kkn_4,synthetic_template,validation
+kapan masa perkuliahan berakhir?,jadwal_kuliah,jadwal_kuliah_5,synthetic_template,test
+perhitungan IPK dari nilai dan SKS ya?,hitung_ipk,hitung_ipk_4,synthetic_template,validation
+cara merawat kucing ya?,out_of_scope,out_of_scope_4,synthetic_template,validation
+batas waktu kontrak KRS?,jadwal_krs,jadwal_krs_4,synthetic_template,validation
+"Min, cara banding nilai?",banding_nilai,banding_nilai_1,synthetic_template,train
+"Tolong info, kapan bayar UKT.",jadwal_ukt,jadwal_ukt_1,synthetic_template,train
+kapan UTS?,jadwal_uts,jadwal_uts_1,synthetic_template,train
+"Min, nilai salah bisa banding?",banding_nilai,banding_nilai_3,synthetic_template,train
+"Min, link SALAM apa?",akses_salam,akses_salam_1,synthetic_template,train
+cara bayar UKT ya?,cara_bayar_ukt,cara_bayar_ukt_1,synthetic_template,train
+"Kak, batas jumlah SKS semester?",batas_sks,batas_sks_2,synthetic_template,train
+"Min, URL sistem akademik?",akses_salam,akses_salam_5,synthetic_template,test
+Saya ingin tahu: jadwal pengenalan kampus.,jadwal_pbak,jadwal_pbak_2,synthetic_template,train
+Mohon informasi: periode unggah nilai semester.,jadwal_nilai,jadwal_nilai_3,synthetic_template,train
+hai ya,greeting,greeting_2,synthetic_template,train
+"Min, periode ujian akhir?",jadwal_uas,jadwal_uas_4,synthetic_template,validation
+alamat web akademik dong,akses_salam,akses_salam_2,synthetic_template,train
+oke cukup admin,closing,closing_5,synthetic_template,test
+kapan PBAK dong,jadwal_pbak,jadwal_pbak_1,synthetic_template,train
+"Mau tanya, kapan nilai semester diproses?",jadwal_nilai,jadwal_nilai_5,synthetic_template,test
+Saya ingin tahu: maksimal ambil SKS berapa.,batas_sks,batas_sks_1,synthetic_template,train
+"Tolong info, UTS mulai tanggal berapa.",jadwal_uts,jadwal_uts_3,synthetic_template,train
+tanggal pengurusan cuti ya?,jadwal_cuti,jadwal_cuti_5,synthetic_template,test
+periode pelaksanaan KKN ya?,jadwal_kkn,jadwal_kkn_3,synthetic_template,train
+jadwal pembayaran UKT ya?,jadwal_ukt,jadwal_ukt_3,synthetic_template,train
+"Kak, kapan UTS?",jadwal_uts,jadwal_uts_1,synthetic_template,train
+deadline uang kuliah?,jadwal_ukt,jadwal_ukt_2,synthetic_template,train
+Boleh tahu link buku pedoman akademik?,pedoman_akademik,pedoman_akademik_1,synthetic_template,train
+"Kak, waktu kegiatan KKN?",jadwal_kkn,jadwal_kkn_5,synthetic_template,test
+"Min, gimana login aplikasi KKN?",cara_kkn,cara_kkn_2,synthetic_template,train
+Mohon informasi: daftar beasiswa UIN.,jenis_beasiswa,jenis_beasiswa_3,synthetic_template,train
+"Mau tanya, akses akun KKN?",cara_kkn,cara_kkn_4,synthetic_template,validation
+Mohon informasi: resep nasi goreng.,out_of_scope,out_of_scope_1,synthetic_template,train
+"Tolong info, prosedur transfer UKT.",cara_bayar_ukt,cara_bayar_ukt_5,synthetic_template,test
+Saya ingin tahu: deadline dosen memasukkan nilai.,jadwal_nilai,jadwal_nilai_4,synthetic_template,validation
+"Tolong info, KKN mulai tanggal berapa.",jadwal_kkn,jadwal_kkn_4,synthetic_template,validation
+"Mau tanya, jadwal pengenalan kampus?",jadwal_pbak,jadwal_pbak_2,synthetic_template,train
+"Min, cara kalkulasi IPK?",hitung_ipk,hitung_ipk_5,synthetic_template,test
+di mana unduh panduan akademik dong,pedoman_akademik,pedoman_akademik_2,synthetic_template,train
+persyaratan ikut komprehensif?,ujian_komprehensif,ujian_komprehensif_4,synthetic_template,validation
+Saya ingin tahu: kapan boleh ikut kompre.,ujian_komprehensif,ujian_komprehensif_2,synthetic_template,train
+UAS mulai tanggal berapa?,jadwal_uas,jadwal_uas_3,synthetic_template,train
+kapan ospek kampus dong,jadwal_pbak,jadwal_pbak_5,synthetic_template,test
+cara akses KHS online dong,cek_khs,cek_khs_4,synthetic_template,validation
+dokumen peraturan akademik ya?,pedoman_akademik,pedoman_akademik_5,synthetic_template,test
+ketentuan cuti akademik?,syarat_cuti,syarat_cuti_3,synthetic_template,train
+"Min, perhitungan IPK dari nilai dan SKS?",hitung_ipk,hitung_ipk_4,synthetic_template,validation
+"Mau tanya, cara cari buku perpustakaan?",akses_perpustakaan,akses_perpustakaan_1,synthetic_template,train
+PBAK tanggal berapa dong,jadwal_pbak,jadwal_pbak_3,synthetic_template,train
+Boleh tahu periode pendaftaran cuti?,jadwal_cuti,jadwal_cuti_3,synthetic_template,train
+gimana kontrak mata kuliah ya?,cara_krs,cara_krs_2,synthetic_template,train
+periode bayar biaya semester dong,jadwal_ukt,jadwal_ukt_4,synthetic_template,validation
+rumus indeks prestasi kumulatif dong,hitung_ipk,hitung_ipk_2,synthetic_template,train
+jadwal pembayaran UKT?,jadwal_ukt,jadwal_ukt_3,synthetic_template,train
+Mohon informasi: terakhir bayar UKT tanggal berapa.,jadwal_ukt,jadwal_ukt_5,synthetic_template,test
+kapan kontrak matkul ya?,jadwal_krs,jadwal_krs_2,synthetic_template,train
+"Kak, harga motor bekas?",out_of_scope,out_of_scope_3,synthetic_template,train
+Mohon informasi: minimal SKS lulus S1.,syarat_sks_lulus,syarat_sks_lulus_1,synthetic_template,train
+"Kak, gimana menghitung IPK?",hitung_ipk,hitung_ipk_3,synthetic_template,train
+gimana mengajukan keberatan nilai ya?,banding_nilai,banding_nilai_4,synthetic_template,validation
+minimal SKS lulus S1 ya?,syarat_sks_lulus,syarat_sks_lulus_1,synthetic_template,train
+"Tolong info, jadwal KRS semester ini.",jadwal_krs,jadwal_krs_5,synthetic_template,test
+"Mau tanya, tanggal pengurusan cuti?",jadwal_cuti,jadwal_cuti_5,synthetic_template,test
+"Kak, periode bayar biaya semester?",jadwal_ukt,jadwal_ukt_4,synthetic_template,validation
+rumus indeks prestasi kumulatif?,hitung_ipk,hitung_ipk_2,synthetic_template,train
+"Min, maksimal ambil SKS berapa?",batas_sks,batas_sks_1,synthetic_template,train
+"Min, kapan ujian tengah kuliah?",jadwal_uts,jadwal_uts_5,synthetic_template,test
+di mana buka SALAM ya?,akses_salam,akses_salam_3,synthetic_template,train
+Saya ingin tahu: cara cari buku perpustakaan.,akses_perpustakaan,akses_perpustakaan_1,synthetic_template,train
+"Min, langkah awal registrasi KKN?",cara_kkn,cara_kkn_5,synthetic_template,test
+cara daftar KIP ya?,kip_kuliah,kip_kuliah_2,synthetic_template,train
+assalamualaikum 😊,greeting,greeting_3,synthetic_template,train
+gimana daftar cuti akademik dong,pengajuan_cuti,pengajuan_cuti_4,synthetic_template,validation
+"Kak, di mana cek nilai semester?",cek_khs,cek_khs_2,synthetic_template,train
+makasih banyak nih,closing,closing_2,synthetic_template,train
+"Tolong info, cara akses KHS online.",cek_khs,cek_khs_4,synthetic_template,validation
+Boleh tahu gimana login aplikasi KKN?,cara_kkn,cara_kkn_2,synthetic_template,train
+"Mau tanya, minimal SKS untuk menyelesaikan S1?",syarat_sks_lulus,syarat_sks_lulus_5,synthetic_template,test
+di mana cari repository skripsi?,akses_perpustakaan,akses_perpustakaan_4,synthetic_template,validation
+selamat pagi!,greeting,greeting_4,synthetic_template,validation
+kuliah aktif tanggal berapa dong,jadwal_kuliah,jadwal_kuliah_4,synthetic_template,validation
+Mohon informasi: nilai salah bisa banding.,banding_nilai,banding_nilai_3,synthetic_template,train
+"Tolong info, cara akses buku aturan kuliah.",pedoman_akademik,pedoman_akademik_3,synthetic_template,train
+"Mau tanya, jadwal ujian akhir semester?",jadwal_uas,jadwal_uas_2,synthetic_template,train
+"Min, kapan UAS?",jadwal_uas,jadwal_uas_1,synthetic_template,train
+akses koleksi digital perpustakaan?,akses_perpustakaan,akses_perpustakaan_5,synthetic_template,test
+"Kak, terakhir bayar UKT tanggal berapa?",jadwal_ukt,jadwal_ukt_5,synthetic_template,test
+Mohon informasi: dokumen peraturan akademik.,pedoman_akademik,pedoman_akademik_5,synthetic_template,test
+Mohon informasi: bayar UKT lewat apa.,cara_bayar_ukt,cara_bayar_ukt_3,synthetic_template,train
+oke cukup 😊,closing,closing_5,synthetic_template,test
+permisi ya,greeting,greeting_5,synthetic_template,test
+"Tolong info, cara kalkulasi IPK.",hitung_ipk,hitung_ipk_5,synthetic_template,test
+deadline uang kuliah dong,jadwal_ukt,jadwal_ukt_2,synthetic_template,train
+cara kalkulasi IPK?,hitung_ipk,hitung_ipk_5,synthetic_template,test
+Saya ingin tahu: surat cuti diajukan ke siapa.,pengajuan_cuti,pengajuan_cuti_3,synthetic_template,train
+"Tolong info, macam program beasiswa.",jenis_beasiswa,jenis_beasiswa_5,synthetic_template,test
+Saya ingin tahu: UTS mulai tanggal berapa.,jadwal_uts,jadwal_uts_3,synthetic_template,train
+Saya ingin tahu: batas waktu kontrak KRS.,jadwal_krs,jadwal_krs_4,synthetic_template,validation
+cara akses eknows?,akses_lms,akses_lms_1,synthetic_template,train
+"Tolong info, jadwal cuti semester.",jadwal_cuti,jadwal_cuti_2,synthetic_template,train
+Boleh tahu total SKS syarat kelulusan?,syarat_sks_lulus,syarat_sks_lulus_3,synthetic_template,train
+"Kak, kapan isi KRS?",jadwal_krs,jadwal_krs_1,synthetic_template,train
+Boleh tahu di mana cari repository skripsi?,akses_perpustakaan,akses_perpustakaan_4,synthetic_template,validation
+cara banding nilai ya?,banding_nilai,banding_nilai_1,synthetic_template,train
+kuliah aktif tanggal berapa?,jadwal_kuliah,jadwal_kuliah_4,synthetic_template,validation
+Mohon informasi: cara daftar KIP.,kip_kuliah,kip_kuliah_2,synthetic_template,train
+hai semuanya,greeting,greeting_2,synthetic_template,train
+"Min, harga motor bekas?",out_of_scope,out_of_scope_3,synthetic_template,train
+makasih banyak 😊,closing,closing_2,synthetic_template,train
+semester pendek mulai tanggal berapa dong,jadwal_semester_antara,jadwal_semester_antara_4,synthetic_template,validation
+kapan semester pendek dong,jadwal_semester_antara,jadwal_semester_antara_1,synthetic_template,train
+"Kak, prosedur permohonan cuti?",pengajuan_cuti,pengajuan_cuti_2,synthetic_template,train
+periode orientasi mahasiswa baru?,jadwal_pbak,jadwal_pbak_4,synthetic_template,validation
+"Min, jadwal ujian tengah semester?",jadwal_uts,jadwal_uts_2,synthetic_template,train
+Saya ingin tahu: di mana materi kuliah online.,akses_lms,akses_lms_4,synthetic_template,validation
+Mohon informasi: jadwal pengisian nilai.,jadwal_nilai,jadwal_nilai_2,synthetic_template,train
+Mohon informasi: LMS UIN apa.,akses_lms,akses_lms_3,synthetic_template,train
+Saya ingin tahu: limit kredit kuliah.,batas_sks,batas_sks_4,synthetic_template,validation
+Boleh tahu kapan isi KRS?,jadwal_krs,jadwal_krs_1,synthetic_template,train
+Saya ingin tahu: di mana buka SALAM.,akses_salam,akses_salam_3,synthetic_template,train
+"Tolong info, periode belajar semester.",jadwal_kuliah,jadwal_kuliah_3,synthetic_template,train
+langkah awal registrasi KKN?,cara_kkn,cara_kkn_5,synthetic_template,test
+"Kak, cara mengajukan cuti?",pengajuan_cuti,pengajuan_cuti_1,synthetic_template,train
+rekomendasi film horor dong,out_of_scope,out_of_scope_5,synthetic_template,test
+"Tolong info, prediksi skor bola.",out_of_scope,out_of_scope_2,synthetic_template,train
+"Mau tanya, jadwal kuliah semester antara?",jadwal_semester_antara,jadwal_semester_antara_2,synthetic_template,train
+makasih banyak deh,closing,closing_2,synthetic_template,train
+Saya ingin tahu: akses koleksi digital perpustakaan.,akses_perpustakaan,akses_perpustakaan_5,synthetic_template,test
+periode mid semester ya?,jadwal_uts,jadwal_uts_4,synthetic_template,validation
+"Tolong info, periode pengisian KRS tanggal berapa.",jadwal_krs,jadwal_krs_3,synthetic_template,train
+"Tolong info, gimana mengajukan keberatan nilai.",banding_nilai,banding_nilai_4,synthetic_template,validation
+batas jumlah SKS semester ya?,batas_sks,batas_sks_2,synthetic_template,train
+"Tolong info, di mana cari repository skripsi.",akses_perpustakaan,akses_perpustakaan_4,synthetic_template,validation
+link buku pedoman akademik dong,pedoman_akademik,pedoman_akademik_1,synthetic_template,train
+total SKS syarat kelulusan?,syarat_sks_lulus,syarat_sks_lulus_3,synthetic_template,train
+"Kak, jadwal KIP mahasiswa baru?",kip_kuliah,kip_kuliah_4,synthetic_template,validation
+jadwal KIP mahasiswa baru dong,kip_kuliah,kip_kuliah_4,synthetic_template,validation
+periode bayar biaya semester?,jadwal_ukt,jadwal_ukt_4,synthetic_template,validation
+"Kak, total SKS syarat kelulusan?",syarat_sks_lulus,syarat_sks_lulus_3,synthetic_template,train
+"Min, cara merawat kucing?",out_of_scope,out_of_scope_4,synthetic_template,validation
+"Min, periode belajar semester?",jadwal_kuliah,jadwal_kuliah_3,synthetic_template,train
+Mohon informasi: periode orientasi mahasiswa baru.,jadwal_pbak,jadwal_pbak_4,synthetic_template,validation
+"Tolong info, jadwal awal perkuliahan.",jadwal_kuliah,jadwal_kuliah_2,synthetic_template,train
+UTS mulai tanggal berapa ya?,jadwal_uts,jadwal_uts_3,synthetic_template,train
+Boleh tahu prosedur mengisi kartu rencana studi?,cara_krs,cara_krs_5,synthetic_template,test
+Boleh tahu metode pembayaran biaya semester?,cara_bayar_ukt,cara_bayar_ukt_4,synthetic_template,validation
+platform e learning kampus?,akses_lms,akses_lms_2,synthetic_template,train
+"Tolong info, portal pembelajaran daring.",akses_lms,akses_lms_5,synthetic_template,test
+"Tolong info, periode ujian akhir.",jadwal_uas,jadwal_uas_4,synthetic_template,validation
+terima kasih!,closing,closing_1,synthetic_template,train
+"Kak, macam program beasiswa?",jenis_beasiswa,jenis_beasiswa_5,synthetic_template,test
+"Min, jadwal kuliah kerja nyata?",jadwal_kkn,jadwal_kkn_2,synthetic_template,train
+Mohon informasi: apa syarat daftar kompre.,ujian_komprehensif,ujian_komprehensif_5,synthetic_template,test
+"Min, portal pendaftaran kuliah kerja nyata?",cara_kkn,cara_kkn_3,synthetic_template,train
+"Min, apa syarat daftar kompre?",ujian_komprehensif,ujian_komprehensif_5,synthetic_template,test
+limit kredit kuliah dong,batas_sks,batas_sks_4,synthetic_template,validation
+"Tolong info, cara banding nilai.",banding_nilai,banding_nilai_1,synthetic_template,train
+harga motor bekas dong,out_of_scope,out_of_scope_3,synthetic_template,train
+Mohon informasi: maksimal ambil SKS berapa.,batas_sks,batas_sks_1,synthetic_template,train
+"Tolong info, rekomendasi film horor.",out_of_scope,out_of_scope_5,synthetic_template,test
+"Mau tanya, berapa SKS paling banyak?",batas_sks,batas_sks_5,synthetic_template,test
+"Mau tanya, kapan final exam kampus?",jadwal_uas,jadwal_uas_5,synthetic_template,test
+Saya ingin tahu: portal akademik UIN.,akses_salam,akses_salam_4,synthetic_template,validation
+Boleh tahu jadwal kuliah semester antara?,jadwal_semester_antara,jadwal_semester_antara_2,synthetic_template,train
+jadwal kuliah kerja nyata?,jadwal_kkn,jadwal_kkn_2,synthetic_template,train
+"Mau tanya, LMS UIN apa?",akses_lms,akses_lms_3,synthetic_template,train
+"Mau tanya, waktu perkuliahan semester antara?",jadwal_semester_antara,jadwal_semester_antara_5,synthetic_template,test
+Mohon informasi: cara akses KHS online.,cek_khs,cek_khs_4,synthetic_template,validation
+alur pengurusan cuti ya?,pengajuan_cuti,pengajuan_cuti_5,synthetic_template,test
+"Kak, kapan boleh ikut kompre?",ujian_komprehensif,ujian_komprehensif_2,synthetic_template,train
+"Mau tanya, cara akses KHS online?",cek_khs,cek_khs_4,synthetic_template,validation
+Mohon informasi: periode bayar biaya semester.,jadwal_ukt,jadwal_ukt_4,synthetic_template,validation
+berapa SKS paling banyak dong,batas_sks,batas_sks_5,synthetic_template,test
+"Kak, periode pelaksanaan KKN?",jadwal_kkn,jadwal_kkn_3,synthetic_template,train
+Boleh tahu alur pengurusan cuti?,pengajuan_cuti,pengajuan_cuti_5,synthetic_template,test
+Boleh tahu cara merawat kucing?,out_of_scope,out_of_scope_4,synthetic_template,validation
+Saya ingin tahu: rumus indeks prestasi kumulatif.,hitung_ipk,hitung_ipk_2,synthetic_template,train
+deadline uang kuliah ya?,jadwal_ukt,jadwal_ukt_2,synthetic_template,train
+jadwal cuti semester ya?,jadwal_cuti,jadwal_cuti_2,synthetic_template,train
+terima kasih min,closing,closing_1,synthetic_template,train
+Saya ingin tahu: lihat hasil studi lewat apa.,cek_khs,cek_khs_5,synthetic_template,test
+ketentuan sanggah nilai?,banding_nilai,banding_nilai_5,synthetic_template,test
+jadwal kuliah semester antara?,jadwal_semester_antara,jadwal_semester_antara_2,synthetic_template,train
+"Mau tanya, syarat cuti kuliah?",syarat_cuti,syarat_cuti_1,synthetic_template,train
+"Min, syarat beasiswa KIP?",kip_kuliah,kip_kuliah_3,synthetic_template,train
+Boleh tahu URL sistem akademik?,akses_salam,akses_salam_5,synthetic_template,test
+kuliah aktif tanggal berapa ya?,jadwal_kuliah,jadwal_kuliah_4,synthetic_template,validation
+Mohon informasi: rekomendasi film horor.,out_of_scope,out_of_scope_5,synthetic_template,test
+"Tolong info, akses koleksi digital perpustakaan.",akses_perpustakaan,akses_perpustakaan_5,synthetic_template,test
+kapan dosen input nilai?,jadwal_nilai,jadwal_nilai_1,synthetic_template,train
+kapan semester pendek?,jadwal_semester_antara,jadwal_semester_antara_1,synthetic_template,train
+"Min, minimal SKS untuk menyelesaikan S1?",syarat_sks_lulus,syarat_sks_lulus_5,synthetic_template,test
+Boleh tahu terakhir bayar UKT tanggal berapa?,jadwal_ukt,jadwal_ukt_5,synthetic_template,test
+"Min, periode SP kampus?",jadwal_semester_antara,jadwal_semester_antara_3,synthetic_template,train
+permisi deh,greeting,greeting_5,synthetic_template,test
+Boleh tahu berapa SKS paling banyak?,batas_sks,batas_sks_5,synthetic_template,test
+assalamualaikum min,greeting,greeting_3,synthetic_template,train
+Saya ingin tahu: gimana buka kartu hasil studi.,cek_khs,cek_khs_3,synthetic_template,train
+"Min, daftar beasiswa UIN?",jenis_beasiswa,jenis_beasiswa_3,synthetic_template,train
+informasi KIP Kuliah dong,kip_kuliah,kip_kuliah_1,synthetic_template,train
+"Tolong info, kuliah aktif tanggal berapa.",jadwal_kuliah,jadwal_kuliah_4,synthetic_template,validation
+"Min, macam program beasiswa?",jenis_beasiswa,jenis_beasiswa_5,synthetic_template,test
+"Kak, kapan semester pendek?",jadwal_semester_antara,jadwal_semester_antara_1,synthetic_template,train
+di mana buka SALAM dong,akses_salam,akses_salam_3,synthetic_template,train
+"Mau tanya, prediksi skor bola?",out_of_scope,out_of_scope_2,synthetic_template,train
+Boleh tahu resep nasi goreng?,out_of_scope,out_of_scope_1,synthetic_template,train
+Boleh tahu kapan UTS?,jadwal_uts,jadwal_uts_1,synthetic_template,train
+"Mau tanya, cara merawat kucing?",out_of_scope,out_of_scope_4,synthetic_template,validation
+"Tolong info, gimana pembayaran uang kuliah.",cara_bayar_ukt,cara_bayar_ukt_2,synthetic_template,train
+"Mau tanya, berapa lama boleh cuti?",syarat_cuti,syarat_cuti_5,synthetic_template,test
+Boleh tahu rumus indeks prestasi kumulatif?,hitung_ipk,hitung_ipk_2,synthetic_template,train
+halo!,greeting,greeting_1,synthetic_template,train
+"Tolong info, prosedur mengisi kartu rencana studi.",cara_krs,cara_krs_5,synthetic_template,test
+"Mau tanya, terakhir bayar UKT tanggal berapa?",jadwal_ukt,jadwal_ukt_5,synthetic_template,test
+"Tolong info, kapan nilai semester diproses.",jadwal_nilai,jadwal_nilai_5,synthetic_template,test
+"Mau tanya, persyaratan ikut komprehensif?",ujian_komprehensif,ujian_komprehensif_4,synthetic_template,validation
+macam program beasiswa?,jenis_beasiswa,jenis_beasiswa_5,synthetic_template,test
+Boleh tahu jadwal pengenalan kampus?,jadwal_pbak,jadwal_pbak_2,synthetic_template,train
+"Min, periode orientasi mahasiswa baru?",jadwal_pbak,jadwal_pbak_4,synthetic_template,validation
+cara mengajukan cuti?,pengajuan_cuti,pengajuan_cuti_1,synthetic_template,train
+gimana mengajukan keberatan nilai?,banding_nilai,banding_nilai_4,synthetic_template,validation
+"Kak, gimana pembayaran uang kuliah?",cara_bayar_ukt,cara_bayar_ukt_2,synthetic_template,train
+Mohon informasi: syarat beasiswa KIP.,kip_kuliah,kip_kuliah_3,synthetic_template,train
+Mohon informasi: kapan UAS.,jadwal_uas,jadwal_uas_1,synthetic_template,train
+akses koleksi digital perpustakaan dong,akses_perpustakaan,akses_perpustakaan_5,synthetic_template,test
+URL sistem akademik?,akses_salam,akses_salam_5,synthetic_template,test
+cara ambil matkul di SALAM dong,cara_krs,cara_krs_4,synthetic_template,validation
+"Kak, berapa SKS paling banyak?",batas_sks,batas_sks_5,synthetic_template,test
+Boleh tahu jumlah SKS tamat kuliah?,syarat_sks_lulus,syarat_sks_lulus_4,synthetic_template,validation
+ada beasiswa apa saja ya?,jenis_beasiswa,jenis_beasiswa_1,synthetic_template,train
+Mohon informasi: pilihan beasiswa mahasiswa.,jenis_beasiswa,jenis_beasiswa_4,synthetic_template,validation
+prosedur transfer UKT dong,cara_bayar_ukt,cara_bayar_ukt_5,synthetic_template,test
+syarat beasiswa KIP dong,kip_kuliah,kip_kuliah_3,synthetic_template,train
+Saya ingin tahu: metode pembayaran biaya semester.,cara_bayar_ukt,cara_bayar_ukt_4,synthetic_template,validation
+"Mau tanya, rekomendasi film horor?",out_of_scope,out_of_scope_5,synthetic_template,test
+Saya ingin tahu: deadline pengajuan cuti semester.,jadwal_cuti,jadwal_cuti_4,synthetic_template,validation
+lihat hasil studi lewat apa?,cek_khs,cek_khs_5,synthetic_template,test
+jadwal awal perkuliahan dong,jadwal_kuliah,jadwal_kuliah_2,synthetic_template,train
+prediksi skor bola dong,out_of_scope,out_of_scope_2,synthetic_template,train
+Boleh tahu tanggal pengurusan cuti?,jadwal_cuti,jadwal_cuti_5,synthetic_template,test
+Mohon informasi: gimana login aplikasi KKN.,cara_kkn,cara_kkn_2,synthetic_template,train
+sampai jumpa deh,closing,closing_3,synthetic_template,train
+Boleh tahu periode belajar semester?,jadwal_kuliah,jadwal_kuliah_3,synthetic_template,train
+"Tolong info, kapan kontrak matkul.",jadwal_krs,jadwal_krs_2,synthetic_template,train
+Saya ingin tahu: minimal SKS untuk cuti.,syarat_cuti,syarat_cuti_2,synthetic_template,train
+Boleh tahu minimal SKS lulus S1?,syarat_sks_lulus,syarat_sks_lulus_1,synthetic_template,train
+Saya ingin tahu: alamat web akademik.,akses_salam,akses_salam_2,synthetic_template,train
+"Kak, cara hitung IPK?",hitung_ipk,hitung_ipk_1,synthetic_template,train
+Saya ingin tahu: cara daftar KKN.,cara_kkn,cara_kkn_1,synthetic_template,train
+rekomendasi film horor?,out_of_scope,out_of_scope_5,synthetic_template,test
+dadah semuanya,closing,closing_4,synthetic_template,validation
+semester pendek mulai tanggal berapa?,jadwal_semester_antara,jadwal_semester_antara_4,synthetic_template,validation
+Boleh tahu prediksi skor bola?,out_of_scope,out_of_scope_2,synthetic_template,train
+"Min, cara lihat KHS?",cek_khs,cek_khs_1,synthetic_template,train
+Saya ingin tahu: ketentuan sanggah nilai.,banding_nilai,banding_nilai_5,synthetic_template,test
+bagaimana cara mengisi KRS ya?,cara_krs,cara_krs_1,synthetic_template,train
+"Mau tanya, jumlah SKS tamat kuliah?",syarat_sks_lulus,syarat_sks_lulus_4,synthetic_template,validation
+di mana materi kuliah online ya?,akses_lms,akses_lms_4,synthetic_template,validation
+Boleh tahu gimana menghitung IPK?,hitung_ipk,hitung_ipk_3,synthetic_template,train
+"Min, lihat hasil studi lewat apa?",cek_khs,cek_khs_5,synthetic_template,test
+"Kak, prosedur transfer UKT?",cara_bayar_ukt,cara_bayar_ukt_5,synthetic_template,test
+"Kak, gimana kontrak mata kuliah?",cara_krs,cara_krs_2,synthetic_template,train
+Mohon informasi: gimana kontrak mata kuliah.,cara_krs,cara_krs_2,synthetic_template,train
+gimana login aplikasi KKN ya?,cara_kkn,cara_kkn_2,synthetic_template,train
+Saya ingin tahu: minimal SKS lulus S1.,syarat_sks_lulus,syarat_sks_lulus_1,synthetic_template,train
+bayar UKT lewat apa dong,cara_bayar_ukt,cara_bayar_ukt_3,synthetic_template,train
+Boleh tahu batas waktu protes nilai?,banding_nilai,banding_nilai_2,synthetic_template,train
+selamat pagi 😊,greeting,greeting_4,synthetic_template,validation
+Saya ingin tahu: kapan UTS.,jadwal_uts,jadwal_uts_1,synthetic_template,train
+Mohon informasi: periode ujian akhir.,jadwal_uas,jadwal_uas_4,synthetic_template,validation
+"Min, cara hitung IPK?",hitung_ipk,hitung_ipk_1,synthetic_template,train
+"Kak, maksimal ambil SKS berapa?",batas_sks,batas_sks_1,synthetic_template,train
+"Tolong info, minimal SKS untuk cuti.",syarat_cuti,syarat_cuti_2,synthetic_template,train
+"Kak, bagaimana cara mengisi KRS?",cara_krs,cara_krs_1,synthetic_template,train
+UTS mulai tanggal berapa dong,jadwal_uts,jadwal_uts_3,synthetic_template,train
+Saya ingin tahu: kapan semester pendek.,jadwal_semester_antara,jadwal_semester_antara_1,synthetic_template,train
